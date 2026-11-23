@@ -1,0 +1,189 @@
+{
+  "analysis_date_utc": "2026-11-16T18:45:00Z",
+  "total_contacts": 21,
+  "top_contacts": [
+    {
+      "name": "Cercarbono",
+      "organization": "Cercarbono",
+      "emails": [
+        "info@cercarbono.com",
+        "media@cercarbono.com"
+      ],
+      "group": "official_contacts",
+      "score": 53,
+      "matched_keywords": [
+        "mrv",
+        "verification",
+        "methane",
+        "circular-economy",
+        "carbon-credits",
+        "biodiversity"
+      ]
+    },
+    {
+      "name": "ApexBrasil (Brazilian Trade and Investment Promotion Agency)",
+      "organization": "ApexBrasil (Brazilian Trade and Investment Promotion Agency)",
+      "emails": [
+        "apexbrasil@apexbrasil.com.br"
+      ],
+      "group": "official_contacts",
+      "score": 48,
+      "matched_keywords": [
+        "biogas",
+        "waste-to-energy",
+        "pilot",
+        "clean-tech",
+        "investment",
+        "brazil"
+      ]
+    },
+    {
+      "name": "IFCCT (Integrated Forum on Climate Change and Trade)",
+      "organization": "IFCCT (Integrated Forum on Climate Change and Trade)",
+      "emails": [
+        "secretariat@ifcct.org"
+      ],
+      "group": "official_contacts",
+      "score": 47,
+      "matched_keywords": [
+        "mrv",
+        "circularity",
+        "climate-trade",
+        "technology-transfer",
+        "brazil",
+        "türkiye"
+      ]
+    },
+    {
+      "name": "Brazilian Ministry of the Environment and Climate Change (MMA)",
+      "organization": "Brazilian Ministry of the Environment and Climate Change (MMA)",
+      "emails": [
+        "asin@mma.gov.br",
+        "imprensa@mma.gov.br"
+      ],
+      "group": "official_contacts",
+      "score": 27,
+      "matched_keywords": [
+        "methane",
+        "organic-waste",
+        "brazil"
+      ]
+    },
+    {
+      "name": "Global Renewables Alliance (GRA)",
+      "organization": "Global Renewables Alliance (GRA)",
+      "emails": [
+        "info@globalrenewablesalliance.org",
+        "bruce@globalrenewablesalliance.org",
+        "sean@globalrenewablesalliance.org"
+      ],
+      "group": "official_contacts",
+      "score": 19,
+      "matched_keywords": [
+        "biogas",
+        "waste-to-energy"
+      ]
+    },
+    {
+      "name": "EPE (Energy Research Office – Inova-e Brasil Platform)",
+      "organization": "EPE (Energy Research Office – Inova-e Brasil Platform)",
+      "emails": [
+        "ascom@epe.gov.br"
+      ],
+      "group": "official_contacts",
+      "score": 17,
+      "matched_keywords": [
+        "biogas",
+        "brazil"
+      ]
+    },
+    {
+      "name": "CEEW (Council on Energy, Environment and Water)",
+      "organization": "CEEW (Council on Energy, Environment and Water)",
+      "emails": [
+        "info@ceew.in",
+        "hemant.mallya@ceew.in"
+      ],
+      "group": "official_contacts",
+      "score": 16,
+      "matched_keywords": [
+        "circular-economy",
+        "decarbonization"
+      ]
+    },
+    {
+      "name": "S-Curve Economics",
+      "organization": "S-Curve Economics",
+      "emails": [
+        ""
+      ],
+      "group": "official_contacts",
+      "score": 13,
+      "matched_keywords": [
+        "decarbonization",
+        "investment"
+      ]
+    },
+    {
+      "name": "EMFF (Environmental Markets Fairness Foundation)",
+      "organization": "EMFF (Environmental Markets Fairness Foundation)",
+      "emails": [
+        "info@efairmarkets.earth"
+      ],
+      "group": "official_contacts",
+      "score": 10,
+      "matched_keywords": [
+        "mrv"
+      ]
+    },
+    {
+      "name": "IRENA (International Renewable Energy Agency)",
+      "organization": "IRENA (International Renewable Energy Agency)",
+      "emails": [
+        "info@irena.org"
+      ],
+      "group": "official_contacts",
+      "score": 10,
+      "matched_keywords": [
+        "biogas"
+      ]
+    }
+  ],
+  "group_summary": {
+    "official_contacts": {
+      "count": 15,
+      "avg_score": 18.4
+    },
+    "ifcct_expert_panel": {
+      "count": 6,
+      "avg_score": 3.5
+    }
+  },
+  "recommended_actions": [
+    {
+      "priority": 1,
+      "action": "Contact Cercarbono (info@cercarbono.com) about certifying Atikova's organic waste diversion as methane/circularity credits",
+      "rationale": "Cercarbono has dedicated Circular Economy program alongside Carbon and Biodiversity programs"
+    },
+    {
+      "priority": 2,
+      "action": "Contact ApexBrasil (apexbrasil@apexbrasil.com.br) about cross-border urban waste-to-biogas pilots",
+      "rationale": "Coordinates Brazil Pavilion and connects international clean-tech startups with Brazilian pilot partners"
+    },
+    {
+      "priority": 3,
+      "action": "Contact IFCCT Secretariat (secretariat@ifcct.org) introducing Atikova as digital MRV and circularity pilot partner",
+      "rationale": "IFCCT focuses on circularity, mutual recognition of environmental standards, cross-border climate technology transfer"
+    },
+    {
+      "priority": 4,
+      "action": "Contact Global Renewables Alliance (info@globalrenewablesalliance.org) about connecting Atikova's waste-to-biogas platform with GRA/IRENA partners at Pavilion D605",
+      "rationale": "GRA unites IHA, GWEC, Global Solar Council, Green Hydrogen Organisation. IRENA publishes waste-to-biogas benchmarks that align with Atikova."
+    },
+    {
+      "priority": 5,
+      "action": "Approach Prof. Frank Jotzo (frank.jotzo@anu.edu.au) or Amb. Hyoeun Jenny Kim in person near session stage",
+      "rationale": "Best in-person targets immediately after the 18:45 session wrap"
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "version": "1.1",
+  "source": "COP31 Antalya - Brazil Pavilion / IFCCT / Global Renewables Hub",
+  "event": "From Dialogue to Solutions: Bridging Climate and Trade for Adaptation and Low-Carbon Transitions",
+  "event_time_utc": "2026-11-16T14:45:00Z",
+  "event_location": "Global Mutirão Room, Brazil Pavilion & Global Renewables Hub (Pavilion D605, Hall B2, Blue Zone), COP31 Antalya",
+  "collected_at_utc": "2026-11-16T18:45:00Z",
+  "contact_groups": {
+    "official_contacts": [
+      {
+        "organization": "IFCCT (Integrated Forum on Climate Change and Trade)",
+        "role": "Secretariat",
+        "emails": ["secretariat@ifcct.org"],
+        "contact_page": "https://ifcct.org/contact-us",
+        "website": "https://ifcct.org/",
+        "why_relevant": "Focuses on circularity, mutual recognition of environmental standards, cross-border climate technology transfer. Directly supports scaling Atikova across Türkiye, Brazil, emerging markets.",
+        "tags": ["climate-trade", "circularity", "MRV", "technology-transfer", "brazil-pavilion"]
+      },
+      {
+        "organization": "ApexBrasil (Brazilian Trade and Investment Promotion Agency)",
+        "role": "Pavilion Coordinator & Investment Partner",
+        "emails": ["apexbrasil@apexbrasil.com.br"],
+        "phone": "+55 (61) 2027-0202",
+        "why_relevant": "Coordinates Brazil Pavilion, connects international clean-tech startups with Brazilian pilot partners and investors. Best match for biogas, waste-to-energy, clean-tech pilots.",
+        "tags": ["biogas", "waste-to-energy", "clean-tech", "investment", "brazil-pavilion"]
+      },
+      {
+        "organization": "EPE (Energy Research Office – Inova-e Brasil Platform)",
+        "role": "Clean Energy & Biofuels R&D",
+        "emails": ["ascom@epe.gov.br"],
+        "contact_portal": "EPE Fale Conosco",
+        "why_relevant": "Tracks clean energy innovation, biogas pathways, R&D funding across Brazil.",
+        "tags": ["biogas", "biofuels", "rd-funding", "clean-energy"]
+      },
+      {
+        "organization": "CGEE (Center for Strategic Studies and Management)",
+        "role": "Inova-e Implementing Partner",
+        "emails": ["comunicacao@cgee.org.br"],
+        "phone": "+55 (61) 3424-9600",
+        "why_relevant": "Co-manages Inova-e innovation platform, Brazil's nature-based and bioeconomy strategies.",
+        "tags": ["bioeconomy", "nature-based-solutions", "innovation"]
+      },
+      {
+        "organization": "Cercarbono",
+        "role": "Carbon, Circular Economy & Biodiversity Credit Standard",
+        "emails": ["info@cercarbono.com", "media@cercarbono.com"],
+        "leadership": "Alex Saer (CEO, former head of Colombia's National Circular Economy Strategy)",
+        "why_relevant": "Certifies carbon credits, circular economy credits, biodiversity credits. Strong fit for verifying avoided landfill methane.",
+        "tags": ["carbon-credits", "circular-economy", "biodiversity", "MRV", "methane-verification"]
+      },
+      {
+        "organization": "EMFF (Environmental Markets Fairness Foundation)",
+        "role": "Nature Integrity Methodology Partner",
+        "emails": ["info@efairmarkets.earth"],
+        "why_relevant": "Co-developed Nature Integrity Methodology with Cercarbono for environmental markets and MRV.",
+        "tags": ["nature-integrity", "MRV", "environmental-markets"]
+      },
+      {
+        "organization": "Brazilian Ministry of the Environment and Climate Change (MMA)",
+        "role": "Pavilion Co-Host & Plano Clima Lead",
+        "emails": ["asin@mma.gov.br", "imprensa@mma.gov.br"],
+        "why_relevant": "Leads Brazil's No Organic Waste (NOW) Plan and Plano Clima 2024–2035 (urban solid waste, methane mitigation).",
+        "tags": ["government", "methane-mitigation", "organic-waste", "plano-clima"]
+      },
+      {
+        "organization": "SEMAE-SC (State Secretariat of Environment and Green Economy of Santa Catarina)",
+        "role": "Coastal & Water Resources",
+        "emails": ["semae@semae.sc.gov.br", "gabinete@semae.sc.gov.br"],
+        "why_relevant": "Manages state-level water resources and coastal environmental planning.",
+        "tags": ["water-resources", "coastal", "state-government"]
+      },
+      {
+        "organization": "SEAS-RJ (Rio de Janeiro State Secretariat for Environment and Sustainability)",
+        "role": "Water Security & Ocean Cleanup Panel Host",
+        "emails": ["gabinete@ambiente.rj.gov.br"],
+        "why_relevant": "Hosted Guanabara Bay circularity and water security session.",
+        "tags": ["water-security", "ocean-cleanup", "circularity"]
+      },
+      {
+        "organization": "CEEW (Council on Energy, Environment and Water)",
+        "role": "Co-Author of Clean Primary Steel Report",
+        "emails": ["info@ceew.in", "hemant.mallya@ceew.in"],
+        "contact_person": "Hemant Mallya (Fellow, Industrial Sustainability)",
+        "why_relevant": "Works on circular economy, sustainable water, industrial decarbonization across emerging economies.",
+        "tags": ["circular-economy", "industrial-decarbonization", "clean-steel"]
+      },
+      {
+        "organization": "S-Curve Economics",
+        "role": "Co-Publisher of Clean Primary Steel Report",
+        "contact_method": "Contact Form or LinkedIn",
+        "why_relevant": "Clean primary steel investment and industrial decarbonization.",
+        "tags": ["clean-steel", "investment"]
+      },
+      {
+        "organization": "Hope The Project",
+        "role": "Documentary Screening",
+        "emails": ["hlhopetheproject@gmail.com"],
+        "why_relevant": "Documentary screening flyer contact.",
+        "tags": ["documentary", "media"]
+      },
+      {
+        "organization": "Global Renewables Alliance (GRA)",
+        "role": "Co-Host of Global Renewables Hub (Pavilion D605, Hall B2, Blue Zone)",
+        "emails": ["info@globalrenewablesalliance.org", "bruce@globalrenewablesalliance.org", "sean@globalrenewablesalliance.org"],
+        "contact_page": "https://globalrenewablesalliance.org/contact-us/",
+        "website": "https://globalrenewablesalliance.org/",
+        "leadership": "Bruce Douglas (CEO), Seán (Media & Communications)",
+        "why_relevant": "Unites major clean-energy associations (IHA, GWEC, Global Solar Council, Green Hydrogen Organisation). Focuses on 3xRenewables, electrification, hydropower & water-energy nexus, bioenergy & waste-to-energy. Strong alignment with Atikova's waste-to-biogas mission.",
+        "tags": ["gra", "global-renewables-alliance", "3xrenewables", "electrification", "hydropower", "water-energy", "bioenergy", "waste-to-biogas", "blue-zone", "pavilion-d605"]
+      },
+      {
+        "organization": "IRENA (International Renewable Energy Agency)",
+        "role": "Co-Host of Global Renewables Hub; Bioenergy / Biogas Program",
+        "emails": ["info@irena.org"],
+        "website": "https://www.irena.org/",
+        "why_relevant": "Publishes global benchmarks for municipal waste-to-biogas and distributed clean energy systems. Directly aligns with Atikova's waste-to-biogas energy estimation platform.",
+        "tags": ["irena", "bioenergy", "biogas", "waste-to-biogas", "global-benchmarks", "blue-zone", "pavilion-d605"]
+      },
+      {
+        "organization": "International Hydropower Association (IHA)",
+        "role": "Founding Member of GRA; Hydropower & Water-Energy Nexus",
+        "emails": ["info@hydropower.org"],
+        "website": "https://www.hydropower.org/",
+        "why_relevant": "Hosts sessions at Pavilion D605 on pumped hydro storage, reservoir management, water-energy infrastructure.",
+        "tags": ["iha", "hydropower", "water-energy-nexus", "pumped-hydro", "reservoir-management"]
+      }
+    ],
+    "ifcct_expert_panel": [
+      {
+        "name": "Prof. Faizel Ismail",
+        "role": "Expert Panel Co-Chair",
+        "institution": "Emeritus Professor & Former Director, Nelson Mandela School of Public Governance, University of Cape Town (UCT)",
+        "email": "faizel.ismail@uct.ac.za",
+        "profile": "UCT Faculty Profile",
+        "tags": ["panelist", "co-chair", "south-africa", "public-governance"]
+      },
+      {
+        "name": "Prof. Frank Jotzo",
+        "role": "Professor of Environmental Economics & Head of Energy",
+        "institution": "Crawford School of Public Policy, Australian National University (ANU)",
+        "email": "frank.jotzo@anu.edu.au",
+        "profile": "ANU Faculty Profile",
+        "tags": ["panelist", "australia", "environmental-economics", "energy", "climate-trade", "green-industry", "in-person-target"]
+      },
+      {
+        "name": "Amb. Hyoeun Jenny Kim",
+        "role": "CEO, Global Industry Decarbonization Hub (ClimateWorks Foundation) & Former Climate Ambassador of South Korea",
+        "institution": "ClimateWorks Foundation",
+        "contact_method": "LinkedIn or ClimateWorks Foundation",
+        "tags": ["panelist", "ceo", "south-korea", "decarbonization-hub", "in-person-target"]
+      },
+      {
+        "name": "Amb. Amenatave Yauvoli",
+        "role": "Director of Biodiversity Conservation & Fiji Office",
+        "institution": "Secretariat of the Pacific Regional Environment Programme (SPREP)",
+        "email": "sprep@sprep.org",
+        "profile": "SPREP Profile",
+        "tags": ["panelist", "fiji", "biodiversity", "sprep"]
+      },
+      {
+        "name": "Vicente Paolo Yu",
+        "role": "Senior Legal Adviser",
+        "institution": "Third World Network (TWN) & Associate Fellow, Geneva Centre for Security Policy (GCSP)",
+        "email": "yu@southcentre.org",
+        "profile": "GCSP Expert Profile",
+        "tags": ["panelist", "legal-adviser", "twn", "gcsp"]
+      },
+      {
+        "name": "Prof. Zou Ji",
+        "role": "CEO & President",
+        "institution": "Energy Foundation China (former Deputy Director General, China's NCSC)",
+        "contact_portal": "Energy Foundation China Institutional Portal",
+        "tags": ["panelist", "china", "energy-foundation"]
+      }
+    ],
+    "recommended_next_steps": [
+      {
+        "priority": 1,
+        "action": "Contact Cercarbono (info@cercarbono.com) about certifying Atikova's organic waste diversion as methane/circularity credits",
+        "rationale": "Cercarbono has dedicated Circular Economy program alongside Carbon and Biodiversity programs"
+      },
+      {
+        "priority": 2,
+        "action": "Contact ApexBrasil (apexbrasil@apexbrasil.com.br) about cross-border urban waste-to-biogas pilots",
+        "rationale": "Coordinates Brazil Pavilion and connects international clean-tech startups with Brazilian pilot partners"
+      },
+      {
+        "priority": 3,
+        "action": "Contact IFCCT Secretariat (secretariat@ifcct.org) introducing Atikova as digital MRV and circularity pilot partner",
+        "rationale": "IFCCT focuses on circularity, mutual recognition of environmental standards, cross-border climate technology transfer"
+      },
+      {
+        "priority": 4,
+        "action": "Contact Global Renewables Alliance (info@globalrenewablesalliance.org) about connecting Atikova's waste-to-biogas platform with GRA/IRENA partners at Pavilion D605",
+        "rationale": "GRA unites IHA, GWEC, Global Solar Council, Green Hydrogen Organisation. IRENA publishes waste-to-biogas benchmarks that align with Atikova."
+      },
+      {
+        "priority": 5,
+        "action": "Approach Prof. Frank Jotzo (frank.jotzo@anu.edu.au) or Amb. Hyoeun Jenny Kim in person near session stage",
+        "rationale": "Best in-person targets immediately after the 18:45 session wrap"
+      }
+    ]
+  }
+}

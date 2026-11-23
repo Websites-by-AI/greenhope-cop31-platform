@@ -1,0 +1,198 @@
+{
+  "version": "1.0",
+  "title": "Sütline / Sıtlina AI — Waste & Business Intelligence Platform",
+  "subtitle": "Waste-to-Value: Turning Waste Management into Measurable Climate, Methane and Circular-Economy Value",
+  "source": "Global Open Proposal and Technical Discussion Framework",
+  "author": "Soheil Sabzevari — Independent Researcher / Waste to Wealth Project Lead",
+  "author_contact": "+1 208 503 3653",
+  "credential": "2025 XPRIZE Design Studio Winner",
+  "location": "Antalya, Türkiye — COP31, November 2026",
+  "proposal_status": "Independent, open for international review and adaptation",
+  "prepared_for": "Global expert, country, city, university, NGO and corporate consideration during and after COP31",
+  "date_utc": "2026-11-16T18:45:00Z",
+
+  "commercial_model": {
+    "name": "Sütline AI — Commercial Engine",
+    "description": "B2B SaaS + AI service platform that generates revenue from restaurants, hotels, and businesses, then reinvests into Waste-to-Value climate infrastructure.",
+    "layers": {
+      "layer_1_waste_intelligence": {
+        "name": "Waste Intelligence",
+        "components": [
+          "measurement", "waste_segregation", "weight_recording", "digital_manifest",
+          "collection_route", "cost_analysis", "waste_reduction_estimation",
+          "MRV_data", "climate_impact_calculation"
+        ],
+        "purpose": "Core measurement system for international climate relevance."
+      },
+      "layer_2_restaurant_hotel_ai": {
+        "name": "Restaurant & Hotel AI",
+        "components": [
+          "Google Reviews analysis", "TripAdvisor analysis", "Instagram analysis",
+          "internal_form analysis", "customer_surveys", "order_data",
+          "popular_item_identification", "complaint_analysis", "portion_size_issues",
+          "quality_issues", "waiting_time", "leftover_food_prediction",
+          "customer_satisfaction_trends", "kitchen_problems", "menu_suggestions",
+          "demand_patterns", "low_demand_days_hours"
+        ],
+        "insight_example": "32% of negative reviews relate to a specific dish that is also among the highest kitchen leftover items."
+      },
+      "layer_3_commercial_services": {
+        "name": "Revenue Streams (B2B SaaS + AI)",
+        "streams": [
+          {"name": "AI Restaurant Analytics", "target": "Restaurant/Hotel", "model": "Monthly subscription"},
+          {"name": "Food Waste Analytics", "target": "Hotel/Restaurant", "model": "Monthly subscription"},
+          {"name": "Review Intelligence", "target": "Restaurant", "model": "Subscription"},
+          {"name": "Menu Optimization", "target": "Restaurant", "model": "Premium"},
+          {"name": "Demand Forecasting", "target": "Hotel/Restaurant", "model": "Premium"},
+          {"name": "Waste Collection", "target": "Business", "model": "Commission"},
+          {"name": "Route Optimization", "target": "Waste Company", "model": "B2B"},
+          {"name": "ESG Dashboard", "target": "Companies", "model": "Subscription"},
+          {"name": "Sustainability Report", "target": "Companies", "model": "Service"},
+          {"name": "MRV Platform", "target": "Project/Municipality", "model": "Contract"},
+          {"name": "Waste Data API", "target": "Tech Companies", "model": "API"},
+          {"name": "AI Consulting", "target": "Companies", "model": "Project"},
+          {"name": "Pilot Management", "target": "Organization/Municipality", "model": "Contract"},
+          {"name": "Corporate Waste Program", "target": "Large Corporations", "model": "Annual contract"}
+        ]
+      },
+      "layer_4_climate_mrv": {
+        "name": "Climate Layer (MRV)",
+        "components": [
+          "waste_reduction", "diversion_rate", "methane_avoidance", "MRV",
+          "independent_verification", "data_governance", "anti_double_counting"
+        ],
+        "governance_note": "Commercial revenue and climate results must have SEPARATE accounting. Do not claim MRV validity from commercial AI revenue."
+      }
+    },
+    "phased_rollout": {
+      "phase_0": {
+        "name": "AI Revenue MVP",
+        "scope": "10-20 restaurants/hotels",
+        "focus": ["Review AI", "Food Waste Dashboard", "AI recommendations", "basic digital manifests", "customer dashboard"],
+        "goal": "First paying customers"
+      },
+      "phase_1": {
+        "name": "Measurable Pilot",
+        "scope": "20-50 businesses",
+        "focus": ["weighing", "waste tracking", "collection data", "route optimization", "baseline", "MRV design"],
+        "goal": "Real data"
+      },
+      "phase_2": {
+        "name": "International Demonstration",
+        "scope": "100+ sites / multiple cities / corporate partners",
+        "focus": ["independent MRV", "academic partners", "climate-finance assessment", "international replication"],
+        "goal": "International ecosystem"
+      }
+    },
+    "tier_model": {
+      "free": "One free analysis for restaurant (100 customer reviews, 5 main problems, 5 cost-reduction suggestions, initial food-waste opportunity estimate)",
+      "paid": "Sütline AI Business — full dashboard",
+      "premium": "AI menu optimization, demand forecasting, waste tracking, ESG, sustainability reporting",
+      "enterprise": "Restaurant chains, hotels, malls, food companies, municipalities",
+      "climate_pilot": "Waste-to-Value MRV with verified data"
+    },
+    "brand_structure": {
+      "parent": "Sütline / Sıtlina AI — Waste & Business Intelligence Platform",
+      "sub_brands": [
+        "Sütline Waste AI — waste management",
+        "Sütline Food AI — food waste reduction",
+        "Sütline Review AI — customer analysis",
+        "Sütline Route AI — collection optimization",
+        "Sütline ESG — sustainability reporting",
+        "Sütline MRV — measurement and verification"
+      ],
+      "umbrella": "Waste to Wealth — Global Climate & Circular Economy Model",
+      "relationship": "Sütline = commercial engine; Waste to Wealth = global climate ecosystem"
+    },
+    "self_improving_loop": {
+      "name": "Continuous Learning / Human-in-the-Loop",
+      "flow": "Data → AI → Action → Result → New Data → Better AI",
+      "inputs": ["Reviews", "Waste", "Sales", "Menu", "Operations"],
+      "note": "Not presented as autonomous self-learning; human-in-the-loop for scientific and commercial defensibility."
+    },
+    "economic_hypothesis": {
+      "preliminary_figure": "Potentially exceeding US$1.8 billion",
+      "status": "Working hypothesis requiring independent validation",
+      "note": "Not a guaranteed return, confirmed market size, government commitment, or XPRIZE award. Not a ceiling — model should grow or shrink based on evidence."
+    },
+    "ncqg_context": {
+      "figure": "US$1.3 trillion per year by 2035",
+      "context": "NCQG (New Collective Quantified Goal) climate finance mobilization challenge",
+      "role": "Waste-to-Value does not claim to provide this amount alone; asks whether better MRV can help mobilize/track/scale a portion of climate finance."
+    }
+  },
+
+  "global_open_proposal": {
+    "title": "Global Open Proposal and Technical Discussion Framework — Waste-to-Value",
+    "purpose": "Open international proposal for discussion, improvement and practical testing. NOT an official proposal of any government, UNFCCC, COP31, XPRIZE or institution.",
+    "central_request": "Please help us make the proposal better.",
+    "invited_participants": [
+      "countries", "international_organizations", "municipalities", "universities",
+      "technology_companies", "waste_management_companies", "investors", "NGOs",
+      "informal_waste_worker_organizations", "independent_experts"
+    ],
+    "review_process": [
+      "Review — experts review the concept",
+      "Criticize — participants identify weaknesses and unrealistic assumptions",
+      "Improve — researchers, governments and companies propose better approaches",
+      "Select — small number of practical pilot opportunities selected",
+      "Measure — real-world results measured independently",
+      "Compare — different technologies, financing models and implementation approaches compared",
+      "Publish — lessons and appropriate non-personal data made available",
+      "Replicate — only proven components considered for international scaling"
+    ],
+    "pilot_windows": {
+      "window_a": {
+        "name": "Food Waste, AI and Methane",
+        "targets": ["hotels", "restaurants", "hospitals", "universities", "institutional kitchens", "catering companies"],
+        "technologies": ["computer vision", "demand forecasting", "inventory optimization", "smart weighing", "food waste classification", "AI assisted procurement", "predictive analytics", "digital monitoring"],
+        "objective": "Can technology produce measurable reduction in food waste and associated emissions at acceptable cost?"
+      },
+      "window_b": {
+        "name": "Collection, Recycling and Informal-Waste-Worker Integration",
+        "components": ["smart bins", "route optimization", "digital manifests", "vehicle tracking", "weighing", "collection optimization", "recycling data", "cooperative structures", "voluntary registration of informal workers", "occupational safety"],
+        "social_safeguard": "Digitalization should NOT remove vulnerable workers. Informal workers should voluntarily transition into safer cooperative/formal structures with livelihood protection."
+      },
+      "timeline_12_months": {
+        "months_0_3": "Baseline — waste streams, volumes, baseline emissions, actor mapping, MRV methodology",
+        "months_3_6": "Digital Measurement — digital weighing, manifests, collection data, AI systems, operational optimization",
+        "months_6_9": "Verification — independent review, preliminary climate results, economic analysis, technology assessment, social impact",
+        "months_9_12": "Evaluation — publish results, identify failures, calculate costs, compare technologies, determine replication justification",
+        "note": "A pilot should be allowed to fail — failure identifies assumptions that should not be scaled."
+      }
+    },
+    "kpis": [
+      "waste_weighed_percentage",
+      "digital_traceability_percentage",
+      "waste_diversion_percentage",
+      "informal_worker_participation",
+      "methane_emission_impact_tCO2e",
+      "cost_efficiency_per_tonne",
+      "material_recovery_tonnes",
+      "food_waste_reduction_percentage",
+      "worker_safety_indicators",
+      "economic_value_verified"
+    ],
+    "data_governance": [
+      "informed_consent",
+      "income_employment_protection",
+      "privacy_GDPR_KVKK",
+      "data_minimization",
+      "independent_verification",
+      "anti_double_counting",
+      "transparency"
+    ],
+    "cooperation_process": [
+      "Step 1 — Review",
+      "Step 2 — Criticize",
+      "Step 3 — Improve",
+      "Step 4 — Select",
+      "Step 5 — Measure",
+      "Step 6 — Compare",
+      "Step 7 — Publish",
+      "Step 8 — Replicate"
+    ],
+    "international_principle": "Do not ask the world to believe the model. Test it.",
+    "final_invitation": "How can we make it scientifically stronger, economically stronger, socially safer and globally more practical?"
+  }
+}

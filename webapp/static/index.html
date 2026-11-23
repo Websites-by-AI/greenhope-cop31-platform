@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fa" dir="rtl">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GreenHope × COP31 Antalya — Investor Intelligence & KAG/RAG Platform</title>
+  <title>GreenHope × COP31 Antalya — Investor Intelligence Platform</title>
   <link rel="stylesheet" href="/static/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
   <!-- ================= LOGIN OVERLAY ================= -->
@@ -16,50 +17,50 @@
         <div>
           <span class="pill pill-emerald">UNFCCC COP31 ANTALYA · NOV 9–20, 2026</span>
           <h1>GreenHope Investor Intelligence</h1>
-          <p class="muted">Verified 66-Entity COP31 Database · Central KAG + Scoped RAG · 4-Tier IP Vault</p>
+          <p class="muted">دیتابیس تایید شده ۶۶ نهاد COP31 · KAG مرکزی + RAG محدود vaultIP سطح ۴</p>
         </div>
       </div>
 
       <div class="demo-hero-box">
         <div class="demo-hero-copy">
-          <strong>Instant Demo Access</strong>
-          <span>Enter immediately with pre-verified AES-256-GCM vault, 10 P1 Knowledge Packs &amp; GreenHope Application Agent.</span>
+          <strong>دسترسی فوری به نسخه نمایشی</span>
+          <span>ورود فوری با vault تایید شده AES-256-GCM، ۱۰ بسته دانش P1 و ഏജنت درخواست GreenHope.</span>
         </div>
         <button id="btn-demo-login" class="btn btn-primary btn-lg" type="button">
-          ⚡ One-Click Demo Login
+          ⚡ ورود یک‌کلیدی نسخه نمایشی
         </button>
         <div class="role-quick-row">
-          <span class="role-label">Or enter as RBAC role:</span>
-          <button class="chip-btn" data-demo-role="ADMIN" type="button">Founder / Admin</button>
-          <button class="chip-btn" data-demo-role="SECURITY_OFFICER" type="button">Security Officer</button>
-          <button class="chip-btn" data-demo-role="MODEL_ENGINEER" type="button">KAG/RAG Engineer</button>
-          <button class="chip-btn" data-demo-role="FORM_OPERATOR" type="button">Form Operator</button>
+          <span class="role-label">یا ورود با نقش RBAC:</span>
+          <button class="chip-btn" data-demo-role="ADMIN" type="button">مؤسس / مدیر</button>
+          <button class="chip-btn" data-demo-role="SECURITY_OFFICER" type="button">افسر امنیتی</button>
+          <button class="chip-btn" data-demo-role="MODEL_ENGINEER" type="button">مهندس KAG/RAG</button>
+          <button class="chip-btn" data-demo-role="FORM_OPERATOR" type="button">اپراتور فرم</button>
         </div>
       </div>
 
-      <div class="divider"><span>OR SIGN IN WITH CREDENTIALS</span></div>
+      <div class="divider"><span>یا ورود با اعتبارنامه</span></div>
 
       <form id="login-form" class="login-form">
         <div class="field-row">
-          <label for="login-username">Username</label>
-          <input id="login-username" type="text" value="demo" placeholder="demo or founder" autocomplete="username" />
+          <label for="login-username">نام کاربری</label>
+          <input id="login-username" type="text" value="demo" placeholder="demo یا founder" autocomplete="username" />
         </div>
         <div class="field-row">
-          <label for="login-password">Password</label>
+          <label for="login-password">رمز عبور</label>
           <input id="login-password" type="password" value="cop31demo" placeholder="cop31demo" autocomplete="current-password" />
         </div>
         <div id="login-error" class="alert alert-danger hidden"></div>
-        <button class="btn btn-secondary btn-full" type="submit">Sign In with Password</button>
+        <button class="btn btn-secondary btn-full" type="submit">ورود با رمز عبور</button>
       </form>
 
       <div class="login-downloads">
-        <span>Need the full offline codebase, Excel workbook, Knowledge Packs &amp; Vault?</span>
+        <span>نیاز به کد oфفاین کامل، اکسل کاربندی، بسته‌های دانش و vault دارید؟</span>
         <div class="download-row">
           <a id="login-zip-link" class="btn btn-zip" href="/api/download/project.zip" download>
-            📦 Download Full Project (.zip)
+            📦 دانلود کل پروژه (.zip)
           </a>
           <a class="btn btn-outline" href="/api/download/excel" download>
-            📊 Excel Registry (.xlsx)
+            📊 اکسل کاربندی (.xlsx)
           </a>
         </div>
       </div>
@@ -73,34 +74,34 @@
         <div class="brand-badge sm">GH</div>
         <div>
           <div class="topbar-title">GreenHope × COP31 Antalya Intelligence</div>
-          <div class="topbar-sub">Central KAG + Scoped RAG · AES-256-GCM Vault · 4-Tier IP Protection</div>
+          <div class="topbar-sub">KAG مرکزی + RAG محدود · vaultIP AES-256-GCM · حفاظت IP لایه ۴</div>
         </div>
       </div>
 
       <div class="topbar-actions">
         <a id="header-zip-link" class="btn btn-zip btn-sm" href="/api/download/project.zip" download>
-          📦 Download Project ZIP <span id="zip-size-badge" class="size-pill"></span>
+          📦 دانلود ZIP پروژه <span id="zip-size-badge" class="size-pill"></span>
         </a>
         <a class="btn btn-outline btn-sm" href="/api/download/excel" download>
-          📊 Excel (.xlsx)
+          📊 اکسل (.xlsx)
         </a>
         <div class="user-pill">
-          <span id="user-name-label">Demo User</span>
+          <span id="user-name-label">کاربر نمایشی</span>
           <span id="user-role-badge" class="pill pill-blue">ADMIN</span>
         </div>
-        <button id="btn-logout" class="btn btn-ghost btn-sm" type="button">Log Out</button>
+        <button id="btn-logout" class="btn btn-ghost btn-sm" type="button">خروج</button>
       </div>
     </header>
 
     <nav class="tabbar" role="tablist">
-      <button class="tab-btn active" data-tab="overview" type="button">1. COP31 Command Center</button>
-      <button class="tab-btn" data-tab="investors" type="button">2. 66-Entity Database</button>
-      <button class="tab-btn" data-tab="packs" type="button">3. 10 P1 Knowledge Packs</button>
-      <button class="tab-btn" data-tab="kagrag" type="button">4. Central KAG + Scoped RAG</button>
-      <button class="tab-btn" data-tab="agent" type="button">5. Application Agent</button>
-      <button class="tab-btn" data-tab="crm" type="button">6. Investor CRM Pipeline</button>
-      <button class="tab-btn" data-tab="master" type="button">7. GREENHOPE_MASTER</button>
-      <button class="tab-btn" data-tab="security" type="button">8. Security Vault &amp; Backup</button>
+      <button class="tab-btn active" data-tab="overview" type="button">۱. مرکز فرماندهی COP31</button>
+      <button class="tab-btn" data-tab="investors" type="button">۲. دیتابیس ۶۶ نهاد</button>
+      <button class="tab-btn" data-tab="packs" type="button">۳. ۱۰ بسته دانش P1</button>
+      <button class="tab-btn" data-tab="kagrag" type="button">۴. KAG مرکزی + RAG</button>
+      <button class="tab-btn" data-tab="agent" type="button">۵. ഏജنت درخواست</button>
+      <button class="tab-btn" data-tab="crm" type="button">۶.नेör线 CRMempleInvestor</button>
+      <button class="tab-btn" data-tab="master" type="button">۷. GREENHOPE_MASTER</button>
+      <button class="tab-btn" data-tab="security" type="button">۸. vaultIP و بکاپ</button>
     </nav>
 
     <main class="main-content">
@@ -111,25 +112,25 @@
 
         <div class="section-header">
           <div>
-            <h2>Top 3 Immediate COP31 Antalya Attack Targets</h2>
-            <p class="muted">Prioritized on verified Nov 2026 Antalya commitments, innovation-to-investment fit, and city-pilot financing pathways.</p>
+            <h2>۳ هدف فوری حملاتی COP31 آنتالیا</h2>
+            <p class="muted">اولویت‌بندی بر اساس تعهدات تایید شده نوبر ۲۰۲۶ آنتالیا، suitability نوآوری-به-سرمایه‌گذاری و مسیرهای লাভ‌گیری پیاده‌شهری.</p>
           </div>
-          <a class="btn btn-zip btn-sm" href="/api/download/project.zip" download>📦 Download Complete Project Archive (.zip)</a>
+          <a class="btn btn-zip btn-sm" href="/api/download/project.zip" download>📦 دانلود کل بایگانی پروژه (.zip)</a>
         </div>
         <div id="top3-grid" class="cards-3"></div>
 
         <div class="split-2">
           <div class="panel">
             <div class="panel-head">
-              <h3>Tier A / B / C Attack Sequence</h3>
-              <span class="pill pill-amber">Strategic Prioritization</span>
+              <h3>روند حملاتی لایه A / B / C</h3>
+              <span class="pill pill-amber">اولویت‌بندی استراتژیک</span>
             </div>
             <div id="tiers-container"></div>
           </div>
           <div class="panel">
             <div class="panel-head">
-              <h3>COP31 Investor &amp; Ecosystem Tree</h3>
-              <span class="pill pill-emerald">Supporters Separated from Investors</span>
+              <h3>درخت cordesκοاليسي Investor & Ecosystem</h3>
+              <span class="pill pill-emerald">حمایت‌کنندگان جدا از Investorها</span>
             </div>
             <div id="ecosystem-tree-container"></div>
           </div>
@@ -140,49 +141,49 @@
       <section id="tab-investors" class="tab-panel">
         <div class="panel">
           <div class="filter-bar">
-            <input id="inv-search" type="search" placeholder="Search 66 entities (BBVA, AIIB, Meridiam, Siemens, GGGI, solar, adaptation...)" />
+            <input id="inv-search" type="search" placeholder="جستجوی ۶۶ نهاد (BBVA، AIIB، Meridiam، Siemens، GGGI، سولار، تأقلم...)" />
             <select id="filter-status">
-              <option value="">All Relationship Statuses</option>
+              <option value="">تمام وضعیت‌های رابطه</option>
               <option value="Investor Confirmed">Investor Confirmed</option>
               <option value="Finance Participant">Finance Participant</option>
               <option value="Potential Strategic Partner">Potential Strategic Partner</option>
               <option value="COP31 Supporter">COP31 Supporter (Non-Investor)</option>
             </select>
             <select id="filter-tier">
-              <option value="">All Tiers</option>
-              <option value="Tier A — Approach Immediately">Tier A — Approach Immediately</option>
-              <option value="Tier B — Core Follow-Up">Tier B — Core Follow-Up</option>
-              <option value="Tier C — Ecosystem / Strategic">Tier C — Ecosystem / Strategic</option>
+              <option value="">تمام لایه‌ها</option>
+              <option value="Tier A — Approach Immediately">لایه A — حمل فوری</option>
+              <option value="Tier B — Core Follow-Up">لایه B — پیگیری پایه</option>
+              <option value="Tier C — Ecosystem / Strategic">لایه C — اکوسیستم / استراتژیک</option>
             </select>
             <select id="filter-priority">
-              <option value="">All AI Priorities</option>
-              <option value="P1">P1 (Immediate Packs)</option>
-              <option value="P2">P2 (Core Follow-Up)</option>
-              <option value="P3">P3 (Ecosystem)</option>
+              <option value="">تمام اولویت‌های AI</option>
+              <option value="P1">P1 (بسته‌های فوری)</option>
+              <option value="P2">P2 (پیگیری پایه)</option>
+              <option value="P3">P3 (اکوسیستم)</option>
             </select>
             <label class="checkbox-inline">
-              <input id="filter-pack-only" type="checkbox" /> 10 P1 Packs Only
+              <input id="filter-pack-only" type="checkbox" /> فقط ۱۰ بسته P1
             </label>
           </div>
           <div class="table-meta">
-            <span id="inv-count-label" class="muted">Showing 66 entities</span>
+            <span id="inv-count-label" class="muted">نمایش ۶۶ نهاد</span>
             <div class="inline-actions">
-              <a class="btn btn-outline btn-xs" href="/api/download/excel" download>Download Excel</a>
-              <a class="btn btn-outline btn-xs" href="/api/download/csv" download>Download CSV</a>
-              <a class="btn btn-outline btn-xs" href="/api/download/json" download>Download JSON</a>
+              <a class="btn btn-outline btn-xs" href="/api/download/excel" download>دانلود اکسل</a>
+              <a class="btn btn-outline btn-xs" href="/api/download/csv" download>دانلود CSV</a>
+              <a class="btn btn-outline btn-xs" href="/api/download/json" download>دانلود JSON</a>
             </div>
           </div>
           <div class="table-wrap">
             <table class="data-table">
               <thead>
                 <tr>
-                  <th>Institution</th>
-                  <th>Relationship Status</th>
-                  <th>Tier / Priority</th>
-                  <th>Fit Score</th>
-                  <th>Branch &amp; Instruments</th>
-                  <th>COP31 Antalya Evidence &amp; GreenHope Fit</th>
-                  <th>Actions</th>
+                  <th>نیداد</th>
+                  <th>وضعیت رابطه</th>
+                  <th>لایه / اولویت</th>
+                  <th>امتیاز سازگاری</th>
+                  <th>شاخه و ابزارها</th>
+                  <th>معادله COP31 آنتالیا و سازگاری GreenHope</th>
+                  <th>عمليات</th>
                 </tr>
               </thead>
               <tbody id="investors-tbody"></tbody>
@@ -196,10 +197,10 @@
         <div class="packs-layout">
           <aside class="panel packs-sidebar">
             <div class="panel-head">
-              <h3>10 P1 Knowledge Packs</h3>
-              <span class="pill pill-emerald">13 Files Each</span>
+              <h3>۱۰ بسته دانش P1</h3>
+              <span class="pill pill-emerald">۱۳ فایل در هر بسته</span>
             </div>
-            <p class="muted small">Standard folder structure: <code>investors/&lt;slug&gt;/identity.md, climate_strategy.md, ..., application_questions.json &amp; evidence/verified_claims.json</code></p>
+            <p class="muted small">ساختار پوشه استاندارد: <code>investors/&lt;slug&gt;/identity.md, climate_strategy.md, ..., application_questions.json &amp; evidence/verified_claims.json</code></p>
             <div id="packs-list" class="packs-list"></div>
           </aside>
           <div class="panel packs-viewer">
@@ -215,52 +216,52 @@
         <div class="panel">
           <div class="panel-head">
             <div>
-              <h3>Central Knowledge Graph (GreenHope 7 Domains ↔ Top 10 COP31 Investors)</h3>
-              <p class="muted small">One canonical Knowledge Graph — NOT 25 fragmented models. Click any investor node to highlight its verified GreenHope domain paths.</p>
+              <h3>گراف دانش مرکزی (GreenHope 7 Domain ↔ top 10 Investor COP31)</h3>
+              <p class="muted small">یک گراف دانش مرکزی — نه ۲۵ مدل مجزا. روی هر گره Investor کلیک کنید تا مسیرهای domaine تایید شده GreenHope را ببینید.</p>
             </div>
-            <span class="pill pill-blue">Central KAG Layer</span>
+            <span class="pill pill-blue">لایه KAG مرکزی</span>
           </div>
           <div id="kg-svg-wrap" class="kg-wrap"></div>
-          <div id="kg-selected-info" class="kg-info-bar">Click any investor node above to inspect its exact Knowledge Graph paths.</div>
+          <div id="kg-selected-info" class="kg-info-bar">روی هر گreh Investor بالا کلیک کنید تا مسیر دقیق KG را ببینید.</div>
         </div>
 
         <div class="split-2">
           <div class="panel">
             <div class="panel-head">
-              <h3>Central Scoped RAG Retrieval Console</h3>
-              <span class="pill pill-emerald">Per-Investor Scope Filter</span>
+              <h3>کنسول استخراج RAG محدود مرکزی</h3>
+              <span class="pill pill-emerald">فیلترスコپ فریم‌ورک</span>
             </div>
             <div class="stack-form">
               <div class="field-row">
-                <label for="rag-scope">Retrieval Scope (Canonical Engine + Per-Investor Isolation)</label>
+                <label for="rag-scope">فیلتر استخراج (Engine مرکزی + Isolation هر Investor)</label>
                 <select id="rag-scope"></select>
               </div>
               <div class="field-row">
-                <label for="rag-query">Ask Evidence-Grounded Question</label>
-                <input id="rag-query" type="text" value="How can GreenHope pitch a city climate resilience pilot and MRV pipeline at COP31?" />
+                <label for="rag-query">پرسش مبتنی بر朝日鉛</label>
+                <input id="rag-query" type="text" value="چگونه GreenHope می‌تواند یک پیاده‌شهری ریزilience و لوله MRV را در COP31 pitches کند؟" />
               </div>
               <div class="preset-row">
-                <button class="chip-btn rag-preset" data-scope="inv_bbva_group" data-q="BBVA Climate Finance Hub innovation to investment cleantech deployment GreenHope" type="button">BBVA Innovation Hub</button>
-                <button class="chip-btn rag-preset" data-scope="inv_aiib" data-q="AIIB GGGI November 16 project preparation investment ready Turkiye climate" type="button">AIIB Nov 16 + GGGI</button>
-                <button class="chip-btn rag-preset" data-scope="inv_world_bank_ibrd" data-q="World Bank IFC guarantees private capital mobilization urban resilience" type="button">World Bank / IFC</button>
-                <button class="chip-btn rag-preset" data-scope="" data-q="COP31 Startup Zone Investor Lounge 3600 m2 green zone" type="button">Global Scope: Startup Zone</button>
+                <button class="chip-btn rag-preset" data-scope="inv_bbva_group" data-q="BBVA Climate Finance Hub innovation to investment cleantech deployment GreenHope" type="button">مرکز نوآوری BBVA</button>
+                <button class="chip-btn rag-preset" data-scope="inv_aiib" data-q="AIIB GGGI project preparation November 16 Turkiye climate" type="button">AIIB ۱۶ نوبر + GGGI</button>
+                <button class="chip-btn rag-preset" data-scope="inv_world_bank_ibrd" data-q="World Bank IFC guarantees private capital mobilization urban resilience" type="button">بانک جهانی / IFC</button>
+                <button class="chip-btn rag-preset" data-scope="" data-q="COP31 Startup Zone Investor Lounge 3600 m2 green zone" type="button">اسکوپ جهانی: Startup Zone</button>
               </div>
-              <button id="btn-run-rag" class="btn btn-primary" type="button">Run Central Scoped RAG Query</button>
+              <button id="btn-run-rag" class="btn btn-primary" type="button">اجرای استعلام RAG مرکزی محدود</button>
             </div>
             <div id="rag-results" class="results-list"></div>
           </div>
 
           <div class="panel">
             <div class="panel-head">
-              <h3>KAG + RAG Investor Comparator</h3>
-              <span class="pill pill-amber">Evidence-Based Ranking</span>
+              <h3>م comparator Investor KAG + RAG</h3>
+              <span class="pill pill-amber">رتب‌بندی مبتنی بر朝日鉛</span>
             </div>
-            <p class="muted small">Example: <em>"Why is BBVA a better target for GreenHope than Ziraat Bankası?"</em></p>
+            <p class="muted small">مثال: <em>«چرا BBVA هدف بهتری از Ziraat Bankası برای GreenHope است؟»</em></p>
             <div class="compare-controls">
               <select id="cmp-a"></select>
               <span class="vs-badge">VS</span>
               <select id="cmp-b"></select>
-              <button id="btn-run-compare" class="btn btn-primary" type="button">Compare</button>
+              <button id="btn-run-compare" class="btn btn-primary" type="button">مقایسه</button>
             </div>
             <div id="compare-results" class="compare-box"></div>
           </div>
@@ -272,34 +273,34 @@
         <div class="panel">
           <div class="workflow-banner">
             <div class="workflow-steps">
-              <span class="step-pill active">1. AUTO-FILL</span>
+              <span class="step-pill active">۱. AUTO-FILL</span>
               <span class="arrow">→</span>
-              <span class="step-pill active">2. REVIEW</span>
+              <span class="step-pill active">۲. REVIEW</span>
               <span class="arrow">→</span>
-              <span class="step-pill active">3. HUMAN APPROVE</span>
+              <span class="step-pill active">۳. HUMAN APPROVE</span>
               <span class="arrow">→</span>
-              <span class="step-pill">4. SUBMIT</span>
+              <span class="step-pill">۴. SUBMIT</span>
             </div>
-            <span class="pill pill-rose">NEVER AI → SUBMIT · ZERO HALLUCINATION · 4-TIER IP SHIELD</span>
+            <span class="pill pill-rose">هرگز AI → SUBMIT · بدون توهم AI · محافظت IP لایه ۴</span>
           </div>
 
           <div class="agent-controls">
             <div class="field-row grow">
-              <label for="agent-investor">Target COP31 Institution</label>
+              <label for="agent-investor">نیداد Investor هدف</label>
               <select id="agent-investor"></select>
             </div>
-            <button id="btn-agent-draft" class="btn btn-primary" type="button">Generate Grounded Draft</button>
-            <button id="btn-agent-approve-all" class="btn btn-secondary" type="button">Approve All Verified Fields</button>
-            <button id="btn-agent-export" class="btn btn-zip" type="button">Export Approved Packet (.json)</button>
+            <button id="btn-agent-draft" class="btn btn-primary" type="button">تولیدлабس الكلمة</button>
+            <button id="btn-agent-approve-all" class="btn btn-secondary" type="button">تایید همه فیلدهای تایید شده</button>
+            <button id="btn-agent-export" class="btn btn-zip" type="button"> יצای 약ет (.json)</button>
           </div>
 
           <div class="preset-row">
-            <span class="role-label">Quick test targets:</span>
+            <span class="role-label">اهداف تست سریع:</span>
             <button class="chip-btn agent-preset" data-inv="inv_bbva_group" type="button">BBVA (P1 Tier A)</button>
-            <button class="chip-btn agent-preset" data-inv="inv_aiib" type="button">AIIB (Nov 16 Target)</button>
-            <button class="chip-btn agent-preset" data-inv="inv_world_bank_ibrd" type="button">World Bank Group</button>
-            <button class="chip-btn agent-preset" data-inv="inv_meridiam" type="button">Meridiam (Infra)</button>
-            <button class="chip-btn agent-preset" data-inv="inv_siemens" type="button">Siemens (Test Supporter Guard)</button>
+            <button class="chip-btn agent-preset" data-inv="inv_aiib" type="button">AIIB (هدdef ۱۶ نوبر)</button>
+            <button class="chip-btn agent-preset" data-inv="inv_world_bank_ibrd" type="button">بانک جهانی</button>
+            <button class="chip-btn agent-preset" data-inv="inv_meridiam" type="button">Meridiam (بنیادی)</button>
+            <button class="chip-btn agent-preset" data-inv="inv_siemens" type="button">Siemens (تست محافظ supporter)</button>
           </div>
 
           <div id="agent-warning" class="alert alert-danger hidden"></div>
@@ -314,46 +315,46 @@
         <div class="panel">
           <div class="panel-head">
             <div>
-              <h3>COP31 Investor Outreach &amp; Application Tracking (CRM Pipeline)</h3>
-              <p class="muted small">Track every COP31 investor from Pack Ready → Draft Auto-Filled → Human Approved → Submitted → Meeting Booked → Partnered. Automatically syncs with the Application Agent and logs every update to the SHA-256 audit chain.</p>
+              <h3>CRM پیگیری درخواست و ارتباط Investor COP31</h3>
+              <p class="muted small">پیگیری هر Investor COP31 از Pack Ready → Draft Auto-Filled → Human Approved → Submitted → Meeting Booked → Partnered. به طور خودکار با estreia درخواست همگام می‌شود و هر آپدیت در زنجیره SHA-256 ثبت می‌شود.</p>
             </div>
             <div class="inline-actions">
-              <a class="btn btn-outline btn-sm" href="/api/download/crm?format=csv" download>📥 Export CRM (.csv)</a>
-              <a class="btn btn-outline btn-sm" href="/api/download/crm?format=json" download>📥 Export CRM (.json)</a>
+              <a class="btn btn-outline btn-sm" href="/api/download/crm?format=csv" download>📥 صادرات CRM (.csv)</a>
+              <a class="btn btn-outline btn-sm" href="/api/download/crm?format=json" download>📥 صادرات CRM (.json)</a>
             </div>
           </div>
 
           <div id="crm-stage-cards" class="crm-stage-grid"></div>
 
           <div class="filter-bar" style="margin-top:14px;">
-            <input id="crm-search" type="search" placeholder="Search CRM by institution, owner, COP31 venue (BBVA Hub, AIIB, Startup Zone), or next action..." />
+            <input id="crm-search" type="search" placeholder="جستجوی CRM بر اساس نهاد، مالک، مکان COP31 (مرکز BBVA، AIIB، Startup Zone)، یا اقدام بعدی..." />
             <select id="crm-filter-stage">
-              <option value="">All Pipeline Stages</option>
+              <option value="">تمام لایه‌های لوله</option>
             </select>
             <select id="crm-filter-priority">
-              <option value="">All Priorities</option>
-              <option value="P1">P1 Targets Only</option>
-              <option value="P2">P2 Core Follow-Up</option>
-              <option value="P3">P3 Ecosystem</option>
+              <option value="">تمام اولویت‌ها</option>
+              <option value="P1">فقط اهداف P1</option>
+              <option value="P2">فقط P2</option>
+              <option value="P3">فقط P3</option>
             </select>
-            <button id="crm-clear-filters" class="btn btn-secondary btn-sm" type="button">Reset Filters</button>
+            <button id="crm-clear-filters" class="btn btn-secondary btn-sm" type="button">بازنشانی فیلترها</button>
           </div>
 
           <div class="table-meta">
-            <span id="crm-count-label" class="muted">Showing 66 tracked COP31 entities</span>
-            <span id="crm-save-toast" class="pill pill-emerald hidden">✓ Saved &amp; Audited</span>
+            <span id="crm-count-label" class="muted">نمایش ۶۶ نیداد پیگیری شده COP31</span>
+            <span id="crm-save-toast" class="pill pill-emerald hidden">✓ ذخیره شد و دارایNT</span>
           </div>
 
           <div class="table-wrap">
             <table class="data-table">
               <thead>
                 <tr>
-                  <th>Institution</th>
-                  <th>Pipeline Stage (Quick Update)</th>
-                  <th>Target Date &amp; Owner</th>
-                  <th>COP31 Venue / Channel</th>
-                  <th>Next Action &amp; Notes</th>
-                  <th>Actions</th>
+                  <th>نیداد</th>
+                  <th>مرحله لوله (به‌روزرسانی سریع)</th>
+                  <th>تاریخ هدف و مالک</th>
+                  <th>مکان / کانال COP31</th>
+                  <th>اقدام بعدی و یادداشت‌ها</th>
+                  <th>عمليات</th>
                 </tr>
               </thead>
               <tbody id="crm-tbody"></tbody>
@@ -367,10 +368,10 @@
         <div class="panel">
           <div class="panel-head">
             <div>
-              <h3>GREENHOPE_MASTER — Canonical Single Source of Truth</h3>
-              <p class="muted small">Every automated application reads strictly from this verified registry. Missing values trigger <code>MISSING_INFORMATION / ASK_USER</code> instead of hallucination. Level 4 RESTRICTED secrets are permanently locked.</p>
+              <h3>GREENHOPE_MASTER — منبع 딱 source صدق</h3>
+              <p class="muted small">هر درخواست اتوماتیک صرفاً از این رجیستری تایید شده می‌خواند. مقادیر مفقود به جای توهم AI، <code>MISSING_INFORMATION / ASK_USER</code> برمی‌گردند. رازهای سطح ۴ ReSTRICTED به طور دائم قفل‌اند.</p>
             </div>
-            <span class="pill pill-emerald">Live Sync with Application Agent</span>
+            <span class="pill pill-emerald">همگام‌سازی زنده با estreia درخواست</span>
           </div>
           <div id="master-fields-grid" class="master-grid"></div>
         </div>
@@ -381,28 +382,28 @@
         <div class="panel backup-panel">
           <div class="panel-head">
             <div>
-              <h3>📦 Complete Project Backup &amp; Export Center</h3>
-              <p class="muted small">Includes full Python backend, Web App, 66-entity Excel/CSV/JSON registry, 10 P1 Knowledge Packs, AES-256-GCM Security Vault, CRM Pipeline data &amp; pytest suite.</p>
+              <h3>📦 مرکز بکاپ و صادرات کامل پروژه</h3>
+              <p class="muted small">شامل کد backend پایتون کامل، اپلیکیشن وب، ۶۶ entropy 엑سل/CSV/JSON رجیستری، ۱۰ بسته دانش P1، vaultIP AES-256-GCM، داده‌های CRM وpytest 스위ت.</p>
             </div>
             <div class="inline-actions">
-              <button id="btn-rebuild-zip" class="btn btn-secondary btn-sm" type="button">🔄 Rebuild Fresh Backup ZIP</button>
-              <a class="btn btn-zip btn-sm" href="/api/download/project.zip" download>📦 Download Full Project ZIP</a>
+              <button id="btn-rebuild-zip" class="btn btn-secondary btn-sm" type="button">🔄 بازسازی ZIP بکاپ تازه</button>
+              <a class="btn btn-zip btn-sm" href="/api/download/project.zip" download>📦 دانلود ZIP کامل پروژه</a>
             </div>
           </div>
           <div id="backup-info-view" class="backup-meta-grid"></div>
           <div class="inline-actions" style="margin-top:12px;">
-            <a class="btn btn-outline btn-xs" href="/api/download/excel" download>📊 66-Entity Excel (.xlsx)</a>
-            <a class="btn btn-outline btn-xs" href="/api/download/crm?format=csv" download>📋 Investor CRM Pipeline (.csv)</a>
-            <a class="btn btn-outline btn-xs" href="/api/download/csv" download>📄 Registry (.csv)</a>
-            <a class="btn btn-outline btn-xs" href="/api/download/json" download>🧩 Registry (.json)</a>
+            <a class="btn btn-outline btn-xs" href="/api/download/excel" download>📊 엑سل ۶۶ نهاد (.xlsx)</a>
+            <a class="btn btn-outline btn-xs" href="/api/download/crm?format=csv" download>📋 لوله CRM (.csv)</a>
+            <a class="btn btn-outline btn-xs" href="/api/download/csv" download>📄 رجیستری (.csv)</a>
+            <a class="btn btn-outline btn-xs" href="/api/download/json" download>🧩 رجیستری (.json)</a>
           </div>
         </div>
 
         <div class="split-2">
           <div class="panel">
             <div class="panel-head">
-              <h3>Step 1 Cryptographic Vault Status</h3>
-              <button id="btn-verify-vault" class="btn btn-primary btn-sm" type="button">Run Live Cryptographic Verification</button>
+              <h3>وضعیت Cryptographic Vault مرحله ۱</h3>
+              <button id="btn-verify-vault" class="btn btn-primary btn-sm" type="button">اجرای تایید رمز زنده</button>
             </div>
             <div id="vault-verify-banner" class="alert alert-success hidden"></div>
             <div id="vault-manifest-view"></div>
@@ -410,8 +411,8 @@
 
           <div class="panel">
             <div class="panel-head">
-              <h3>4-Tier Anti-Copying IP Protection Matrix</h3>
-              <span class="pill pill-rose">Strict Leak Prevention</span>
+              <h3>ماتریس حفاظت IP لایه ۴ anti-copying</h3>
+              <span class="pill pill-rose">م Prevent leaked</span>
             </div>
             <div id="ip-tiers-view"></div>
           </div>
@@ -419,20 +420,20 @@
 
         <div class="panel">
           <div class="panel-head">
-            <h3>Tamper-Evident SHA-256 Hash-Chained Audit Log</h3>
-            <span id="audit-chain-badge" class="pill pill-emerald">Chain Valid</span>
+            <h3>زنجیره SHA-256 hash-chained ant-tamper</h3>
+            <span id="audit-chain-badge" class="pill pill-emerald">زنجیره معتبر</span>
           </div>
           <div class="table-wrap">
             <table class="data-table">
               <thead>
                 <tr>
-                  <th>Seq</th>
-                  <th>Timestamp (UTC)</th>
-                  <th>Actor &amp; Role</th>
-                  <th>Action</th>
-                  <th>Outcome</th>
-                  <th>Details</th>
-                  <th>Entry SHA-256</th>
+                  <th>ردیف</th>
+                  <th>زمانی (UTC)</th>
+                  <th> بازیگر و نقش</th>
+                  <th>عملیات</th>
+                  <th>نتیجه</th>
+                  <th>جزئیات</th>
+                  <th>SHA-256 ورودی</th>
                 </tr>
               </thead>
               <tbody id="audit-tbody"></tbody>
@@ -447,12 +448,15 @@
   <div id="entity-modal" class="modal-backdrop hidden">
     <div class="modal-card">
       <div class="modal-head">
-        <h3 id="modal-title">Institution Details</h3>
-        <button id="modal-close" class="btn btn-ghost btn-sm" type="button">✕ Close</button>
+        <h3 id="modal-title">جزئیات نهاد</h3>
+        <button id="modal-close" class="btn btn-ghost btn-sm" type="button">✕ بستن</button>
       </div>
       <div id="modal-body" class="modal-body"></div>
     </div>
   </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" class="toast hidden">عملیات با موفقیت انجام شد</div>
 
   <script src="/static/app.js"></script>
 </body>

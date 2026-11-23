@@ -1,0 +1,172 @@
+{
+  "version": "1.0",
+  "title": "COP31 Antalya — AI Tools & Initiatives Database (November 2026)",
+  "source": "User-provided COP31 AI tools overview",
+  "collected_at_utc": "2026-11-16T18:45:00Z",
+  "location": "Antalya, Türkiye — COP31, UNFCCC",
+  "description": "Comprehensive database of AI platforms, tools, and initiatives launched or active at COP31 and in UNFCCC climate negotiations context.",
+  "initiatives": [
+    {
+      "id": "cop31_ai_pledge",
+      "name": "Antalya AI Pledge (تعهدنامه هوش مصنوعی آنتالیا)",
+      "type": "Global Commitment / Pledge",
+      "organizations": ["Presidency of COP31 (Türkiye)", "International Telecommunication Union (ITU)"],
+      "description": "Joint initiative with 270+ global commitments focused on low-power AI models, environmental data transparency, and circular economy.",
+      "focus_areas": ["Low-power AI models", "Environmental data transparency", "Circular economy"],
+      "commitments_count": "270+",
+      "url": "https://www.itu.int/hub/2026/11/is-cop31-a-turning-point-for-sustainable-ai/",
+      "relevance_to_atikova": "High — aligns with circular economy and environmental data transparency goals of Atikova waste-to-biogas MRV platform.",
+      "tags": ["ai-pledge", "itu", "cop31-turkiye", "circular-economy", "environmental-data", "sustainable-ai"]
+    },
+    {
+      "id": "ai_cleantech_initiative",
+      "name": "AI-Enabled Cleantech Initiative (ابتکار فناوری پاک مبتنی بر هوش مصنوعی)",
+      "type": "Platform / Investment Initiative",
+      "organizations": ["Türkiye Ministry of Industry and Technology", "GreenWise Investment Fund"],
+      "description": "Shared platform connecting climate AI startups with investors and helping them move beyond pilot stage.",
+      "focus_areas": ["Climate AI startups", "Investor matchmaking", "Pilot-to-scale transition"],
+      "url": "https://balkangreenenergynews.com/new-cop31-initiatives-call-for-green-ai-development/",
+      "relevance_to_atikova": "High — directly connects climate AI startups (like Atikova) with investors for pilot scaling.",
+      "tags": ["cleantech", "ai-startups", "investment", "greenwise", "türkiye-ministry", "pilot-scaling"]
+    },
+    {
+      "id": "ai_digital_twins_cities",
+      "name": "AI, Digital Twins & IoT for Cities (فراخوان هوش مصنوعی، همزادهای دیجیتال و IoT برای شهرها)",
+      "type": "UN Programme",
+      "organizations": ["UNFCCC", "UN-Habitat", "ITU"],
+      "description": "Joint programme for using AI and IoT to optimize urban management and reduce greenhouse gas emissions.",
+      "focus_areas": ["Urban management optimization", "GHG emissions reduction", "Digital twins", "IoT for cities"],
+      "url": "https://theclimatewatch.com/cop31-launches-ai-and-green-industry-initiatives-to-cut-emissions/",
+      "relevance_to_atikova": "High — urban waste management and municipal emissions align with Atikova's city-pilot strategy.",
+      "tags": ["unfccc", "un-habitat", "itu", "digital-twins", "iot", "cities", "urban-management"]
+    },
+    {
+      "id": "unep_mars_waste",
+      "name": "UNEP MARS Methane Detection Expansion to Waste Sector (گسترش رصد متان UNEP MARS به بخش پسماند)",
+      "type": "Open Source AI System",
+      "organizations": ["United Nations Environment Programme (UNEP)"],
+      "description": "UNEP's Methane Alert and Response System (MARS) AI methane detection system officially expanded to the waste sector. Code and datasets are open-source.",
+      "focus_areas": ["Methane detection", "Waste sector", "Open source code", "Open datasets", "AI monitoring"],
+      "open_source": true,
+      "url": "https://www.unep.org/en/news-and-stories/press-release/ai-helping-un-detect-methane-emissions-and-spark-real-reductions",
+      "relevance_to_atikova": "Critical — direct alignment with Atikova's methane prevention and waste-to-biogas mission. Open-source code can be integrated or adapted.",
+      "tags": ["unep", "mars", "methane", "open-source", "waste-sector", "ai-detection", "datasets"]
+    },
+    {
+      "id": "ai_climate_institute",
+      "name": "AI Climate Institute (مؤسسه هوش مصنوعی و اقلیم)",
+      "type": "Research / Capacity Building Institute",
+      "organizations": ["UNESCO", "ITU", "Brazil"],
+      "description": "New center launched at COP31 to strengthen climate AI capacity-building and training in developing countries.",
+      "focus_areas": ["Climate AI capacity building", "Training", "Developing countries"],
+      "url": "https://www.unesco.org/en/green-digital-transformation/cop31",
+      "relevance_to_atikova": "Medium — capacity building and training for climate AI in developing countries, relevant for international replication.",
+      "tags": ["unesco", "itu", "brazil", "ai-climate-institute", "capacity-building", "training"]
+    },
+    {
+      "id": "negotiatecop",
+      "name": "NegotiateCOP (دستیار مذاکرات اقلیمی دولت آلمان)",
+      "type": "RAG-based AI Negotiation Tool",
+      "organizations": ["German Ministries", "GIZ"],
+      "description": "RAG-based AI tool built on UNFCCC registered documents and proposals. Answers based on official UNFCCC documents, compares country positions, extracts red lines.",
+      "focus_areas": ["RAG", "UNFCCC documents", "Country position comparison", "Red line extraction", "Climate negotiations"],
+      "open_source": false,
+      "url": "https://www.bmz-digital.global/en/negotiate-cop-ai-tool-equal-climate-negotiations/",
+      "relevance_to_atikova": "Medium — useful for understanding negotiation positions and UNFCCC document context for waste/methane clauses.",
+      "tags": ["germany", "giz", "rag", "unfccc", "negotiations", "ai-tool"]
+    },
+    {
+      "id": "climate_policy_radar",
+      "name": "Climate Policy Radar (رادار سیاست‌های اقلیمی)",
+      "type": "AI Data Infrastructure",
+      "organizations": ["UNFCCC (direct collaboration)"],
+      "description": "AI-based data infrastructure making all global climate laws, NDC reports, and Rio Convention documents semantically searchable.",
+      "focus_areas": ["Climate laws", "NDC reports", "Rio Convention documents", "Semantic search"],
+      "open_source": false,
+      "url": "https://www.climatepolicyradar.org/",
+      "relevance_to_atikova": "Medium — semantic search of climate policies relevant for waste and methane regulations.",
+      "tags": ["climate-policy-radar", "unfccc", "ndc", "semantic-search", "climate-laws"]
+    },
+    {
+      "id": "chatclimate",
+      "name": "ChatClimate (هوش مصنوعی چت‌اقلیم)",
+      "type": "University RAG Model",
+      "organizations": ["ETH Zurich (Switzerland)"],
+      "description": "University RAG model that restricts answers exclusively to IPCC scientific reports to avoid AI hallucination.",
+      "focus_areas": ["IPCC reports only", "Hallucination prevention", "Scientific accuracy", "Academic RAG"],
+      "open_source": false,
+      "url": "https://www.chatclimate.ai/",
+      "relevance_to_atikova": "Low-Medium — IPCC-only restriction limits waste-specific data, but methodology (hallucination-free RAG) aligns with GreenHope zero-hallucination principle.",
+      "tags": ["eth-zurich", "rag", "ipcc", "hallucination-prevention", "academic"]
+    }
+  ],
+  "open_source_tools": [
+    {
+      "id": "unep_mars_waste",
+      "name": "UNEP MARS",
+      "open_source": true,
+      "code_available": "Likely via UNEP/GitHub (to be verified)",
+      "datasets_available": true,
+      "relevance": "Methane detection for waste sector — direct Atikova alignment"
+    }
+  ],
+  "rag_relevant_tools": [
+    {
+      "id": "negotiatecop",
+      "name": "NegotiateCOP",
+      "type": "RAG",
+      "source_documents": "UNFCCC registered documents and proposals"
+    },
+    {
+      "id": "climate_policy_radar",
+      "name": "Climate Policy Radar",
+      "type": "Semantic Search / RAG",
+      "source_documents": "Climate laws, NDC reports, Rio Convention documents"
+    },
+    {
+      "id": "chatclimate",
+      "name": "ChatClimate",
+      "type": "RAG",
+      "source_documents": "IPCC scientific reports only"
+    }
+  ],
+  "atinkova_alignment_opportunities": [
+    {
+      "opportunity": "Integrate UNEP MARS open-source methane detection",
+      "description": "Use MARS code/datasets for waste-sector methane verification in Atikova's MRV layer.",
+      "priority": "Critical",
+      "tool": "UNEP MARS"
+    },
+    {
+      "opportunity": "Connect with AI-Enabled Cleantech Initiative investors",
+      "description": "GreenWise Fund + Türkiye Ministry platform for climate AI startup investment.",
+      "priority": "High",
+      "tool": "AI-Enabled Cleantech Initiative"
+    },
+    {
+      "opportunity": "Align with Antalya AI Pledge commitments",
+      "description": "270+ global commitments on circular economy and environmental data transparency.",
+      "priority": "High",
+      "tool": "Antalya AI Pledge"
+    },
+    {
+      "opportunity": "Use UNFCCC/UN-Habitat/ITU urban AI programme",
+      "description": "City-pilot strategy alignment for municipal waste management.",
+      "priority": "Medium",
+      "tool": "AI, Digital Twins & IoT for Cities"
+    },
+    {
+      "opportunity": "Adopt hallucination-free RAG methodology (ChatClimate model)",
+      "description": "IPCC-only restriction principle aligns with GreenHope zero-hallucination Application Agent.",
+      "priority": "Medium",
+      "tool": "ChatClimate / ETH Zurich"
+    }
+  ],
+  "recommended_next_steps": [
+    "Verify UNEP MARS open-source code repository and download for integration",
+    "Contact GreenWise Fund / AI-Enabled Cleantech Initiative for investor introduction",
+    "Review Antalya AI Pledge commitments for circular economy alignment",
+    "Evaluate Climate Policy Radar API for waste/methane policy semantic search",
+    "Consider ChatClimate methodology for zero-hallucination RAG in GreenHope Application Agent"
+  ]
+}
