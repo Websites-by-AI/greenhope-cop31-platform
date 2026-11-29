@@ -1151,6 +1151,271 @@ async function runWasteFundDetails() {
   }
 }
 
+/* ==================== OUTREACH MESSAGE BANK ==================== */
+
+const OUTREACH_MESSAGES = {
+  hotel: [
+    {
+      title: "کاهش ۲۵٪ ضایعات بوفه باز — هتل‌های ۵ ستاره",
+      langTR: "5 Yıldızlı Otel Operasyonlarında %25 Gıda Atığı Azaltımı & Pilot Önerisi",
+      bodyTR: `Sayın [Otel Adı] Genel Müdürü ve Sürdürülebilirlik Yöneticisi,
+
+XPRIZE Carbon Removal havuzunda kayıtlı iklim girişimi Atikova olarak; açık büfe ve mutfak operasyonlarınızda oluşan organik atıkları IoT sensörlerimizle takip ederek gıda israfını ve bertaraf maliyetlerinizi %25 oranında düşürmeyi teklif ediyoruz.
+
+30 günlük sıfır maliyetli ve risksiz pilot projemiz hakkında 10 dakikalık bir görüşme rica ederiz.
+
+Detaylar & Canlı Portal: https://atikova-zero-waste-cop31.pages.dev
+Doğrudan İletişim / WhatsApp: +12085033653
+Web: https://atikova.com`,
+      langFA: "مدیریت محترم و مدیر پایداری [نام هتل]",
+      bodyFA: `تیم نوآوری اقلیمی Atikova (ثبت‌شده در رقابت ۱۰۰ میلیون دلاری XPRIZE)، آماده است با نصب حسگرهای IoT در بخش بوفه و آشپزخانه، ضایعات غذایی و هزینه‌های تخلیه زباله هتل شما را تا ۲۵٪ کاهش دهد.
+
+جهت بررسی پایلوت رایگان و ۳۰ روزه آماده برگزاری جلسه کوتاه آنلاین هستیم.
+
+شماره تماس مستقیم و واتساپ فرستنده: +12085033653
+پرتال: https://atikova-zero-waste-cop31.pages.dev`,
+    },
+    {
+      title: "نشان اقامتگاه پیشگام پسماند صفر — COP31",
+      langTR: "COP31 Antalya Zirvesi Öncesi Oteliniz İçin Sıfır Atık Sertifikasyon Programı",
+      bodyTR: `Sayın [Otel Adı] Yönetimi,
+
+Antalya'da gerçekleşecek COP31 İklim Zirvesi kapsamında otelinizin Birleşmiş Milletler delegasyonları nezdinde 'Sıfır Atık Öncüsü' olarak konumlanmasını sağlıyoruz. Atikova dijital karbon ve atık sertifikasyon altyapımızla tesisinize prestijli yeşil otel statüsü kazandırmak isteriz.
+
+Canlı Sistem: https://atikova-zero-waste-cop31.pages.dev
+WhatsApp & Tel: +12085033653`,
+      langFA: "مدیریت محترم [نام هتل]",
+      bodyFA: `در راستای میزبانی آنتالیا از اجلاس اقلیمی COP31، پلتفرم Atikova هتل شما را به عنوان «اقامتگاه پیشگام پسماند صفر» برای هیئت‌های دیپلماتیک سازمان ملل مجهز و گواهی رسمی اعتبارات کربنی صادر می‌کند.
+
+واتساپ و تماس مستقیم: +12085033653`,
+    },
+  ],
+  supermarket: [
+    {
+      title: "کاهش ۲۰-۳۰٪ ضایعات میوه و سبزیجات",
+      langTR: "Süpermarket Şubelerinde Taze Gıda Firesini %25 Azaltan Yapay Zekâ Sistemi",
+      bodyTR: `Sayın [Market Zinciri] Tedarik Zinciri ve Operasyon Direktörü,
+
+Atikova yapay zekâ destekli raf ömrü ve atık tahminleme sistemimiz, şubelerinizdeki taze gıda firelerini %20-30 oranında minimize ederken, oluşan kaçınılmaz organik atıkları yerinde biyo-komposta dönüştürmektedir.
+
+30 günlük pilot çalışmamızı merkez lojistik tesisinizde test etmek için randevu talep ederiz.
+
+İnceleyiniz: https://atikova-zero-waste-cop31.pages.dev
+İletişim & WhatsApp: +12085033653`,
+      langFA: "مدیر محترم عملیات و زنجیره تأمین [نام سوپرمارکت]",
+      bodyFA: `سیستم پیش‌بینی هوش مصنوعی Atikova افت و ضایعات بخش میوه و سبزیجات شعب شما را ۲۰ تا ۳۰ درصد کاهش داده و ضایعات باقی‌مانده را در محل به بیوکمپوست ارگانیک تبدیل می‌کند.
+
+تماس و واتساپ: +12085033653`,
+    },
+  ],
+  factory: [
+    {
+      title: "بیوکمپوست و کریدیت کربن Scope 3 — CBAM",
+      langTR: "Endüstriyel Gıda Atıklarından Biyo-Kompost & CBAM Karbon Kredisi Üretimi",
+      bodyTR: `Sayın [Fabrika / Sanayi Kuruluşu] Fabrika Müdürü,
+
+Avrupa Yeşil Mutabakatı ve CBAM sınırda karbon vergisi düzenlemelerine tam uyum sağlamanız adına; üretim hattınızdaki organik yan ürünleri yerinde biyo-dönüşümle katma değerli organik gübreye dönüştürüyor ve XPRIZE onaylı Kapsam 3 karbon kredisi üretiyoruz.
+
+Detaylı teknik sunum için: https://atikova-zero-waste-cop31.pages.dev
+WhatsApp & Çağrı: +12085033653`,
+      langFA: "مدیر محترم کارخانه [نام شرکت صنعتی]",
+      bodyFA: `جهت معافیت از جریمه‌های مالیات کربن مرزی اتحادیه اروپا (CBAM)، سامانه‌های ما ضایعات خط تولید شما را به بیوکمپوست غنی تبدیل کرده و گواهی رسمی کربن‌زدایی با استاندارد XPRIZE صادر می‌نمایند.
+
+تماس و واتساپ: +12085033653`,
+    },
+  ],
+  university: [
+    {
+      title: "همکاری Ar-Ge — هورایزن اروپا و TÜBİTAK",
+      langTR: "COP31 & Horizon Europe Kapsamında Ortak Sıfır Atık Ar-Ge İş Birliği",
+      bodyTR: `Sayın [Üniversite / Teknopark] Çevre Mühendisliği & TTO Koordinatörlüğü,
+
+XPRIZE Carbon Removal havuzunda yer alan girişimimiz Atikova olarak, üniversitenizle Horizon Europe ve TÜBİTAK iklim fonları kapsamında ortak Ar-Ge projesi yürütmek ve COP31 zirvesinde ortak akademik bildiri sunmak istiyoruz.
+
+Proje Detayları: https://atikova-zero-waste-cop31.pages.dev
+WhatsApp: +12085033653`,
+      langFA: "ریاست و دفتر انتقال فناوری محترم دانشگاه [نام دانشگاه]",
+      bodyFA: `استارتاپ Atikova آماده عقد تفاهم‌نامه پژوهشی مشترک در چارچوب گرنت‌های هورایزن اروپا و اجلاس بین‌المللی COP31 جهت پایش کربن دانشگاهی و تولید مقالات مشترک می‌باشد.
+
+واتساپ: +12085033653`,
+    },
+  ],
+};
+
+function renderOutreachMessages(category) {
+  const container = document.getElementById("outreach-messages");
+  const messages = OUTREACH_MESSAGES[category] || [];
+  container.innerHTML = messages.map((m, i) => `
+    <div class="outreach-message">
+      <div class="outreach-message-head">
+        <div class="outreach-message-title">${esc(m.title)}</div>
+        <span class="outreach-message-lang">TR / FA</span>
+      </div>
+      <div class="outreach-message-body"><strong>TR:</strong> ${esc(m.langTR)}<br><br>${esc(m.bodyTR)}</div>
+      <div class="outreach-message-body" style="margin-top:10px; border-top:1px solid var(--border); padding-top:8px;"><strong>FA:</strong> ${esc(m.langFA)}<br><br>${esc(m.bodyFA)}</div>
+      <div class="outreach-message-whatsapp">💬 واتساپ: https://wa.me/?text=${encodeURIComponent(m.bodyFA)}</div>
+    </div>
+  `).join("");
+}
+
+document.querySelectorAll(".outreach-cat").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".outreach-cat").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    renderOutreachMessages(btn.dataset.cat);
+  });
+});
+
+document.getElementById("btn-outreach-send").addEventListener("click", async () => {
+  const resultBox = document.getElementById("outreach-result");
+  resultBox.classList.remove("hidden");
+  resultBox.className = "alert alert-info";
+  resultBox.textContent = "در حال ارسال ایمیل...";
+  try {
+    const res = await apiFetch("/api/send-email", {
+      method: "POST",
+      body: JSON.stringify({
+        to: "investor@cop31.tr",
+        subject: "GreenHope COP31 — proposition de partenariat zéro déchet",
+        body: "پیام تبلیغاتی برای همکاری در پروژه پسماند صفر COP31",
+        senderName: "GreenHope Founder",
+        senderEmail: "founder@greenhope.ai",
+      }),
+    });
+    showToast("پیام با موفقیت ارسال شد ✓", "success");
+    resultBox.innerHTML = `<strong>ارسال موفق ✓</strong><br>رسید: ${res.receiptId}<br>گیرنده: ${res.recipient}<br>زمان: ${res.timestamp}`;
+  } catch (err) {
+    resultBox.className = "alert alert-danger";
+    resultBox.textContent = "خطا در ارسال: " + err.message;
+  }
+});
+
+document.getElementById("btn-outreach-whatsapp").addEventListener("click", () => {
+  const resultBox = document.getElementById("outreach-result");
+  resultBox.classList.remove("hidden");
+  resultBox.className = "alert alert-info";
+  resultBox.innerHTML = `<strong>لینک واتساپ</strong><br>https://wa.me/?text=GreenHope%20COP31%20Zero%20Waste%20Partnership<br>تلفن: +12085033653`;
+  showToast("لینک واتساپ آماده شد", "success");
+});
+
+/* ==================== TELEGRAM BOT SIMULATOR ==================== */
+
+const TELEGRAM_RESPONSES = {
+  "/grants": `💰 *COP31 AKTİF HİBE, FON VE YATIRIM FIRSATLARI:*
+
+1. *🇹🇷 TÜBİTAK 1501 Sanayi Ar-Ge Hibe Destek Programı*
+• *Kategori:* Ar-Ge ve Sanayi Hibesi
+• *Hacim:* 15.000.000 ₺'ye kadar
+• *Son Başvuru:* Kasım 2026
+• *Detay:* Sıfır atık, yapay zeka görüntü işleme ve biyokompost alanında faaliyet gösteren teknopark girişimlerine %75 hibe desteği.
+• *Başvuru:* startup@cop31.tr
+
+2. *🏦 Türkiye İş Bankası Yeşil Dönüşüm ve ESG Fonu*
+• *Kategori:* Yeşil Finansman & Yatırım
+• *Hacim:* 5.000.000 $
+• *Son Başvuru:* Açık Başvuru (COP31 Dönemi)
+• *Detay:* Oteller ve belediyelerle sıfır atık entegrasyonu sağlayan iklim girişimlerine doğrudan tohum yatırım ve yeşil kredi hattı.
+• *Başvuru:* startup@cop31.tr
+
+3. *🇪🇺 Horizon Europe - Döngüsel Ekonomi & CBAM Fonu*
+• *Kategori:* Uluslararası Fon
+• *Hacim:* 2.500.000 €
+• *Son Başvuru:* Aralık 2026
+• *Detay:* Avrupa Yeşil Mutabakatı karbon sınır mekanizması ve geri dönüşüm inovasyonları konsorsiyum çağrısı.
+• *Başvuru:* startup@cop31.tr
+
+📩 *Detaylı başvuru dosyanızı* startup@cop31.tr *adresine iletebilirsiniz.`,
+
+  "/scholarships": `🎓 *COP31 SIFIR ATIK ÜNİVERSİTE BURSLARI VE AKADEMİK FIRSATLAR:*
+
+1. *İTÜ Çevre Mühendisliği Araştırma Bursu*
+• 3 adet Yüksek Lisans / Doktora bursu
+• Tez konusu: Görüntü işleme ile atık ayrıştırma optimizasyonu
+• Destek: Tam burs + Atikova bünyesinde araştırma stajı
+
+2. *Boğaziçi Üniversitesi Yeşil Kampüs Grantı*
+• Kampüs içi biyokompost ve organik atık azaltım projesi
+• Ortak bildiri ile COP31 Pavyonunda sunum hakkı
+
+📩 *Akademik niyet mektubunuzu* startup@cop31.tr *adresine gönderiniz.`,
+
+  "/startups": `🚀 *COP31 ZERO WASTE STARTUP SHOWCASE:*
+
+Atikova Zero-Waste Hub — ۱۰ بخش تأثیرگذار و ۵۰۰ لید سازمانی برای COP31.
+داشتن نمونه کار در: تفکیک هوشمند با بینایی ماشین، بیوکمپوست، حسگرهای IoT، نرم‌افزار حسابداری کربن و ESG، بسته‌بندی‌های زیست‌تخریب‌پذیر.
+
+📩 startup@cop31.tr | +12085033653`,
+
+  "/apply": `🚀 *GİRİŞİM / PROJE BAŞVURUSU (COP31 ZERO WASTE SHOWCASE):*
+
+Girişiminizi 500 kurumsal lider, banka ve yatırımcıya tanıtmak için:
+
+1. Girişim adı ve yönetici iletişim bilgileri
+2. Pitch Deck (PDF veya web sitesi bağlantısı)
+3. Sıfır atık kategorisi (Görüntü işleme, Kompost, IoT, Karbon ESG)
+4. Talep edilen destek (Yatırım, Hibe, Burs, Pilot Uygulama)
+
+Bilgilerinizi resmi koordinasyon e-postamız startup@cop31.tr adresine gönderin.`,
+
+  "/kag": `🧠 *BILGI GRAFIĞI (KAG) VE SIFIR ATIK YÖNETMELİĞİ:*
+
+گراف دانش مرکزی GreenHope — نه ۲۵ مدل مجزا. روی هر گره سرمایه‌گذار کلیک کنید تا مسیرهای domaine تایید شده را ببینید.
+
+Scoped RAG per-investor retrieval. بدون توهم · MISSING_INFORMATION / ASK_USER when data missing.`,
+
+  "/contact": `📞 *RESMİ KOORDİNASYON VE İLETİŞİM:*
+
+📧 startup@cop31.tr
+📞 +12085033653 (WhatsApp & Tel)
+🌐 https://cop31.atovika.com
+🌐 https://greenhope-cop31-platform.pages.dev`,
+};
+
+function addTelegramMessage(text, isBot = true) {
+  const container = document.getElementById("telegram-messages");
+  const time = new Date().toLocaleTimeString("fa-IR", { hour: "2-digit", minute: "2-digit" });
+  const msgDiv = document.createElement("div");
+  msgDiv.className = `telegram-msg ${isBot ? "telegram-bot" : "telegram-user"}`;
+  msgDiv.innerHTML = `${esc(text)}<div class="telegram-time">${time}</div>`;
+  container.appendChild(msgDiv);
+  container.scrollTop = container.scrollHeight;
+}
+
+document.getElementById("btn-telegram-send").addEventListener("click", () => {
+  const input = document.getElementById("telegram-input");
+  const text = input.value.trim();
+  if (!text) return;
+  addTelegramMessage(text, false);
+  input.value = "";
+  setTimeout(() => {
+    const lower = text.toLowerCase();
+    let response = TELEGRAM_RESPONSES[lower] || "دستور نامشروع است. دستورات موجود: /grants, /scholarships, /startups, /apply, /kag, /contact";
+    addTelegramMessage(response, true);
+  }, 800);
+});
+
+document.getElementById("telegram-input").addEventListener("keypress", (e) => {
+  if (e.key === "Enter") {
+    document.getElementById("btn-telegram-send").click();
+  }
+});
+
+// Initial state: render hotel outreach messages and Telegram welcome
+renderOutreachMessages("hotel");
+addTelegramMessage("🌿 به ربات oficiais Atikova COP31 خوش آمدید! این ربات فعال hibe, burs و sponsorluk ف refinstantها را نمایش می‌دهد.", true);
+
+document.getElementById("btn-pilot-apply").addEventListener("click", () => {
+  const resultBox = document.getElementById("pilot-result");
+  resultBox.classList.remove("hidden");
+  resultBox.className = "alert alert-info";
+  resultBox.innerHTML = `<strong>درخواست پایلوت ثبت شد ✓</strong><br>شرکت: GreenHope Pilot · مدت: ۳۰ روز · هزینه: صفر ریسک<br>تلاقی: +12085033653`;
+  showToast("درخواست پایلوت ۳۰ روزه ثبت شد", "success");
+});
+
+document.getElementById("btn-pilot-whatsapp").addEventListener("click", () => {
+  window.open("https://wa.me/?text=درخواست%20پایلوت%20۳۰%20روزه%20Atikova%20COP31", "_blank");
+});
+
 /* ==================== EVENT WIRING ==================== */
 function bindEvents() {
   document.getElementById("btn-demo-login").addEventListener("click", () => loginDemo("ADMIN"));
