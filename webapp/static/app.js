@@ -1494,3 +1494,4 @@ function bindEvents() {
 }
 
 document.addEventListener("DOMContentLoaded", initApp);
+// redeploy trigger 1795966601
