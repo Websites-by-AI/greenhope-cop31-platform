@@ -105,6 +105,24 @@ async function loginCredentials(evt) {
 
 async function enterDashboard(user) {
   state.user = user;
+  // Generate session link
+  const sessionId = "GH-" + Math.random().toString(36).substring(2, 10).toUpperCase();
+  state.sessionId = sessionId;
+  localStorage.setItem("gh_session_id", sessionId);
+  const sessionLink = window.location.origin + "?session=" + sessionId;
+  const sessionBadge = document.getElementById("session-badge");
+  if (sessionBadge) {
+    sessionBadge.textContent = "SESSION: " + sessionId;
+    sessionBadge.title = sessionLink;
+    sessionBadge.style.cursor = "pointer";
+    sessionBadge.onclick = () => {
+      navigator.clipboard.writeText(sessionLink).then(() => {
+        sessionBadge.textContent = "✓ کپی شد!";
+        setTimeout(() => { sessionBadge.textContent = "SESSION: " + sessionId; }, 2000);
+      });
+    };
+  }
+
   document.getElementById("login-view").classList.add("hidden");
   document.getElementById("app-view").classList.remove("hidden");
   document.getElementById("user-name-label").textContent = user.display_name;
@@ -231,8 +249,15 @@ async function loadOverview() {
 
 /* ==================== TAB 2: 66-ENTITY DATABASE ==================== */
 async function loadInvestors() {
-  const data = await apiFetch("/api/investors");
-  state.investors = data.investors || [];
+  let data;
+  try {
+    data = await apiFetch("/api/investors");
+  } catch (e) {
+    // Fallback to static investor data if API is unavailable
+    data = await apiFetch("/data/cop31_investors_verified.json");
+    data._static = true;
+  }
+  state.investors = data.investors || data || [];
   renderInvestorsTable();
 }
 
