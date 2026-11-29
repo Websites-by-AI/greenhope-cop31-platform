@@ -10,7 +10,7 @@
 <body>
   <!-- ================= LOGIN OVERLAY ================= -->
   <section id="login-view" class="login-shell">
-    <div class="login-bg-glow"></div>
+    <div class="login-bg"></div>
     <div class="login-card">
       <div class="login-brand">
         <div class="brand-badge">GH</div>
@@ -21,20 +21,18 @@
         </div>
       </div>
 
-      <div class="demo-hero-box">
-        <div class="demo-hero-copy">
+      <div class="demo-box">
+        <div class="demo-text">
           <strong>دسترسی فوری به نسخه نمایشی</strong>
-          <span>ورود فوری با کرم تایید شده AES-256-GCM، ۱۰ بسته دانش P1 و ഏجنٹ درخواست GreenHope.</span>
+          <span>ورود یک‌کلیدی با کرم تایید شده AES-256-GCM، ۱۰ بسته دانش P1 و ای‑جنٹ درخواست GreenHope.</span>
         </div>
-        <button id="btn-demo-login" class="btn btn-primary btn-lg" type="button">
-          ⚡ ورود یک‌کلیدی نسخه نمایشی
-        </button>
-        <div class="role-quick-row">
+        <button id="btn-demo-login" class="btn btn-primary btn-lg" type="button">⚡ ورود یک‌کلیدی نسخه نمایشی</button>
+        <div class="role-row">
           <span class="role-label">یا ورود با نقش RBAC:</span>
-          <button class="chip-btn" data-demo-role="ADMIN" type="button">مؤسس / مدیر</button>
-          <button class="chip-btn" data-demo-role="SECURITY_OFFICER" type="button">افسر امنیتی</button>
-          <button class="chip-btn" data-demo-role="MODEL_ENGINEER" type="button">مهندس KAG/RAG</button>
-          <button class="chip-btn" data-demo-role="FORM_OPERATOR" type="button">اپراتور فرم</button>
+          <button class="chip" data-demo-role="ADMIN">مؤسس / مدیر</button>
+          <button class="chip" data-demo-role="SECURITY_OFFICER">افسر امنیتی</button>
+          <button class="chip" data-demo-role="MODEL_ENGINEER">مهندس KAG/RAG</button>
+          <button class="chip" data-demo-role="FORM_OPERATOR">اپراتور فرم</button>
         </div>
       </div>
 
@@ -42,11 +40,11 @@
 
       <form id="login-form" class="login-form">
         <div class="field-row">
-          <label for="login-username">نام کاربری</label>
+          <label>نام کاربری</label>
           <input id="login-username" type="text" value="demo" placeholder="demo یا founder" autocomplete="username" />
         </div>
         <div class="field-row">
-          <label for="login-password">رمز عبور</label>
+          <label>رمز عبور</label>
           <input id="login-password" type="password" value="cop31demo" placeholder="cop31demo" autocomplete="current-password" />
         </div>
         <div id="login-error" class="alert alert-danger hidden"></div>
@@ -56,12 +54,8 @@
       <div class="login-downloads">
         <span>نیاز به کد آف‌لاین کامل، اکسل کاربندی، بسته‌های دانش و کرم دارید؟</span>
         <div class="download-row">
-          <a id="login-zip-link" class="btn btn-zip" href="/api/download/project.zip" download>
-            📦 دانلود کل پروژه (.zip)
-          </a>
-          <a class="btn btn-outline" href="/api/download/excel" download>
-            📊 اکسل کاربندی (.xlsx)
-          </a>
+          <a id="login-zip-link" class="btn btn-zip" href="/api/download/project.zip" download>📦 دانلود کل پروژه (.zip)</a>
+          <a class="btn btn-outline" href="/api/download/excel" download>📊 اکسل کاربندی (.xlsx)</a>
         </div>
       </div>
     </div>
@@ -77,14 +71,11 @@
           <div class="topbar-sub">KAG مرکزی + RAG محدود · کرم‑IP AES-256-GCM · حفاظت IP لایه ۴</div>
         </div>
       </div>
-
       <div class="topbar-actions">
         <a id="header-zip-link" class="btn btn-zip btn-sm" href="/api/download/project.zip" download>
           📦 دانلود ZIP پروژه <span id="zip-size-badge" class="size-pill"></span>
         </a>
-        <a class="btn btn-outline btn-sm" href="/api/download/excel" download>
-          📊 اکسل (.xlsx)
-        </a>
+        <a class="btn btn-outline btn-sm" href="/api/download/excel" download>📊 اکسل (.xlsx)</a>
         <div class="user-pill">
           <span id="user-name-label">کاربر نمایشی</span>
           <span id="user-role-badge" class="pill pill-blue">ADMIN</span>
@@ -187,8 +178,8 @@
           <div id="cop31-intent-results" class="intent-results"></div>
           <div id="cop31-intent-feedback" class="intent-feedback" style="margin-top:12px; display:flex; gap:12px; align-items:center;">
             <span class="muted small">آیا مفید بود؟</span>
-            <button class="chip-btn" data-vote="up" type="button">👍 بله</button>
-            <button class="chip-btn" data-vote="down" type="button">👎 خیر</button>
+            <button class="chip" data-vote="up" type="button">👍 بله</button>
+            <button class="chip" data-vote="down" type="button">👎 خیر</button>
           </div>
         </div>
 
@@ -208,12 +199,8 @@
               <div class="fund-focus">پوشش: مدیریت پسماند · متان · اقتصاد دایره‌ای · MRV دیجیتال</div>
             </div>
             <div class="fund-actions">
-              <button id="btn-waste-fund-demo" class="btn btn-primary btn-lg" type="button">
-                ⚡ نسخه نمایشی صندوق پسماند و متان
-              </button>
-              <button id="btn-waste-fund-details" class="btn btn-outline btn-lg" type="button">
-                📋 جزئیات صندوق
-              </button>
+              <button id="btn-waste-fund-demo" class="btn btn-primary btn-lg" type="button">⚡ نسخه نمایشی صندوق پسماند و متان</button>
+              <button id="btn-waste-fund-details" class="btn btn-outline btn-lg" type="button">📋 جزئیات صندوق</button>
             </div>
           </div>
           <div id="waste-fund-result" class="alert alert-info hidden"></div>
@@ -221,21 +208,11 @@
 
         <div class="split-2">
           <div class="panel">
-            <div class="panel-head">
-              <div>
-                <h3>روند حملاتی لایه A / B / C</h3>
-              </div>
-              <span class="pill pill-amber">اولویت‌بندی استراتژیک</span>
-            </div>
+            <div class="panel-head"><div><h3>روند حملاتی لایه A / B / C</h3></div><span class="pill pill-amber">اولویت‌بندی استراتژیک</span></div>
             <div id="tiers-container"></div>
           </div>
           <div class="panel">
-            <div class="panel-head">
-              <div>
-                <h3>د línست Investment & Ecosystem</h3>
-              </div>
-              <span class="pill pill-emerald">حمایت‌کنندگان جدا از سرمایه‌گذاران</span>
-            </div>
+            <div class="panel-head"><div><h3>د línست Investment & Ecosystem</h3></div><span class="pill pill-emerald">حمایت‌کنندگان جدا از سرمایه‌گذاران</span></div>
             <div id="ecosystem-tree-container"></div>
           </div>
         </div>
@@ -265,9 +242,7 @@
               <option value="P2">P2 (پیگیری پایه)</option>
               <option value="P3">P3 (اکوسیستم)</option>
             </select>
-            <label class="checkbox-inline">
-              <input id="filter-pack-only" type="checkbox" /> فقط ۱۰ بسته P1
-            </label>
+            <label class="checkbox-inline"><input id="filter-pack-only" type="checkbox" /> فقط ۱۰ بسته P1</label>
           </div>
           <div class="table-meta">
             <span id="inv-count-label" class="muted">نمایش ۶۶ نهاد</span>
@@ -280,15 +255,7 @@
           <div class="table-wrap">
             <table class="data-table">
               <thead>
-                <tr>
-                  <th>نیداد</th>
-                  <th>وضعیت رابطه</th>
-                  <th>لایه / اولویت</th>
-                  <th>امتیاز سازگاری</th>
-                  <th>شاخه و ابزارها</th>
-                  <th>معادله COP31 آنتالیا و سازگاری GreenHope</th>
-                  <th>عملیات</th>
-                </tr>
+                <tr><th>نیداد</th><th>وضعیت رابطه</th><th>لایه / اولویت</th><th>امتیاز سازگاری</th><th>شاخه و ابزارها</th><th>معادله COP31 آنتالیا و سازگاری GreenHope</th><th>عملیات</th></tr>
               </thead>
               <tbody id="investors-tbody"></tbody>
             </table>
@@ -296,40 +263,19 @@
         </div>
       </section>
 
-      <!-- TAB 3: 10 P1 KNOWLEDGE PACKS -->
-      <section id="tab-packs" class="tab-panel">
-        <div class="packs-layout">
-          <aside class="panel packs-sidebar">
-            <div class="panel-head">
-              <h3>۱۰ بسته دانش P1</h3>
-              <span class="pill pill-emerald">۱۳ فایل در هر بسته</span>
-            </div>
-            <p class="muted small">ساختار پوشه استاندارد: <code>investors/&lt;slug&gt;/identity.md, climate_strategy.md, ..., application_questions.json &amp; evidence/verified_claims.json</code></p>
-            <div id="packs-list" class="packs-list"></div>
-          </aside>
-          <div class="panel packs-viewer">
-            <div id="pack-header" class="pack-viewer-head"></div>
-            <div id="pack-file-tabs" class="file-tabs"></div>
-            <div id="pack-file-content" class="pack-content"></div>
-          </div>
-        </div>
-      </section>
-
-      <!-- TAB 4: ZERO WASTE & STARTUP HUB (Atikova-style) -->
+      <!-- TAB 3: ZERO WASTE & STARTUP HUB (Atikova-style) -->
       <section id="tab-zerowaste" class="tab-panel">
         <div class="panel">
           <div class="panel-head">
             <div>
               <h3>صنایع زهبل صفر — هاب استارتاپ و سرمایه‌گذاری COP31</h3>
-              <p class="muted small">样هindustrial IoT scales · بیوهضم · گواهی کربن Scope 3 · پکیج ۳۰ روزه پাইলوت رایگان · 四 مسیر سرمایه‌گذاری.</p>
+              <p class="muted small">样هindustrial IoT scales · بیوهضم · گواهی کربن Scope 3 · پکیج ۳۰ روزه پایلوت رایگان · چهار مسیر سرمایه‌گذاری.</p>
             </div>
             <span class="pill pill-emerald">Zero-Waste Hub</span>
           </div>
           <div class="zerowaste-grid">
             <div class="panel half-panel">
-              <div class="panel-head">
-                <h3>۱. راهکارهای fiber (Core Solutions)</h3>
-              </div>
+              <div class="panel-head"><h3>۱. راهکارهای أساسية (Core Solutions)</h3></div>
               <div class="solution-list">
                 <div class="solution-card">
                   <div class="solution-title">سنسورهای هوشمند پسماند غذا</div>
@@ -354,9 +300,7 @@
               </div>
             </div>
             <div class="panel half-panel">
-              <div class="panel-head">
-                <h3>۲. چهار مسیر سرمایه‌گذاری (Investment Tracks)</h3>
-              </div>
+              <div class="panel-head"><h3>۲. چهار مسیر سرمایه‌گذاری (Investment Tracks)</h3></div>
               <div class="investment-list">
                 <div class="investment-card">
                   <div class="investment-title">مسیر اول: سهام و سرمایه‌گذاریPhysical</div>
@@ -375,7 +319,7 @@
                 </div>
                 <div class="investment-card">
                   <div class="investment-title">مسیر چهارم: پیش‌خرید اعتبارات کربن</div>
-                  <div class="investment-desc"> پیش‌خرید بلندمدت گواهی‌های تاییدشده کاهش متان با قیمت تضمین‌شده و معافیت‌های مالیاتی.</div>
+                  <div class="investment-desc"> پیش‌خریز بلندمدت گواهی‌های تاییدشده کاهش متان با قیمت تضمین‌شده و معافیت‌های مالیاتی.</div>
                   <div class="investment-action"><strong>اقدام:</strong> حجم تن کربن درخواستی: +12085033653</div>
                 </div>
               </div>
@@ -385,42 +329,12 @@
 
         <!-- PILOT PROGRAM -->
         <div class="panel">
-          <div class="panel-head">
-            <div>
-              <h3>۳. پکیج ۳۰ روزه پایلوت رایگان (Zero-Risk Pilot)</h3>
-              <p class="muted small">صفر هزینه برای ۱۰۰ شرکت برتر ترکیه · نصب سنسور · آموزش پرسنل · گزارش هفتگی · پیش‌نویس گواهی COP31.</p>
-            </div>
-            <span class="pill pill-rose">۰ ریسک · ۳۰ روز</span>
-          </div>
+          <div class="panel-head"><div><h3>۳. پکیج ۳۰ روزه پایلوت رایگان (Zero-Risk Pilot)</h3></div><span class="pill pill-rose">۰ ریسک · ۳۰ روز</span></div>
           <div class="pilot-steps">
-            <div class="pilot-step">
-              <span class="pilot-step-num">۱</span>
-              <div>
-                <div class="pilot-step-title">نصب سنسورهای هوشمند</div>
-                <div class="pilot-step-desc">نصب و راه‌اندازی سنسورهای هوشمند در آشپزخانه اصلی و بخش سلف‌سرویس</div>
-              </div>
-            </div>
-            <div class="pilot-step">
-              <span class="pilot-step-num">۲</span>
-              <div>
-                <div class="pilot-step-title">آموزش پرسنل</div>
-                <div class="pilot-step-desc">آموزش پرسنل طی یک جلسه ۳۰ دقیقه‌ای</div>
-              </div>
-            </div>
-            <div class="pilot-step">
-              <span class="pilot-step-num">۳</span>
-              <div>
-                <div class="pilot-step-title>گزارش تحلیلی هفتگی</div>
-                <div class="pilot-step-desc">ارائه گزارش تحلیلی هفتگی با ذکر ذخیره ریالی و حجم کربن صرفه‌جویی‌شده</div>
-              </div>
-            </div>
-            <div class="pilot-step">
-              <span class="pilot-step-num">۴</span>
-              <div>
-                <div class="pilot-step-title">پیش‌نویس گواهی COP31</div>
-                <div class="pilot-step-desc">صدور پیش‌نویس گواهی COP31 برای شرکت</div>
-              </div>
-            </div>
+            <div class="pilot-step"><span class="pilot-step-num">۱</span><div><div class="pilot-step-title">نصب سنسورهای هوشمند</div><div class="pilot-step-desc">نصب و راه‌اندازی سنسورهای هوشمند در آشپزخانه اصلی و بخش سلف‌سرویس</div></div></div>
+            <div class="pilot-step"><span class="pilot-step-num">۲</span><div><div class="pilot-step-title">آموزش پرسنل</div><div class="pilot-step-desc">آموزش پرسنل طی یک جلسه ۳۰ دقیقه‌ای</div></div></div>
+            <div class="pilot-step"><span class="pilot-step-num">۳</span><div><div class="pilot-step-title">گزارش تحلیلی هفتگی</div><div class="pilot-step-desc">ارائه گزارش تحلیلی هفتگی با ذکر ذخیره ریالی و حجم کربن صرفه‌جویی‌شده</div></div></div>
+            <div class="pilot-step"><span class="pilot-step-num">۴</span><div><div class="pilot-step-title">پیش‌نویس گواهی COP31</div><div class="pilot-step-desc">صدور پیش‌نویس گواهی COP31 برای شرکت</div></div></div>
           </div>
           <div class="pilot-actions" style="margin-top:16px;">
             <button id="btn-pilot-apply" class="btn btn-primary btn-lg" type="button">⚡ درخواست پایلوت ۳۰ روزه</button>
@@ -431,18 +345,12 @@
 
         <!-- OUTREACH MESSAGE BANK -->
         <div class="panel">
-          <div class="panel-head">
-            <div>
-              <h3>۴. بانک پیام‌های آماده ارسال (Outreach Message Bank)</h3>
-              <p class="muted small>قالب‌های پیام دو‌زبانه (ترکی + فارسی) برای هتل‌ها، سوپرمارکت‌ها، صنایع غذایی و دانشگاه‌ها.</p>
-            </div>
-            <span class="pill pill-blue">B2B Outreach</span>
-          </div>
+          <div class="panel-head"><div><h3>۴. بانک پیام‌های آماده ارسال (Outreach Message Bank)</h3></div><span class="pill pill-blue">B2B Outreach</span></div>
           <div class="outreach-categories" style="display:flex; gap:8px; overflow-x:auto; margin-bottom:14px;">
-            <button class="chip-btn outreach-cat active" data-cat="hotel" type="button">🏨 هتل‌های ۵ ستاره</button>
-            <button class="chip-btn outreach-cat" data-cat="supermarket" type="button">🛒 سوپرمارکت‌ها</button>
-            <button class="chip-btn outreach-cat" data-cat="factory" type="button">🏭 صنایع غذایی</button>
-            <button class="chip-btn outreach-cat" data-cat="university" type="button">🎓 دانشگاه‌ها</button>
+            <button class="chip outreach-cat active" data-cat="hotel">🏨 هتل‌های ۵ ستاره</button>
+            <button class="chip outreach-cat" data-cat="supermarket">🛒 سوپرمارکت‌ها</button>
+            <button class="chip outreach-cat" data-cat="factory">🏭 صنایع غذایی</button>
+            <button class="chip outreach-cat" data-cat="university">🎓 دانشگاه‌ها</button>
           </div>
           <div id="outreach-messages" class="outreach-messages"></div>
           <div style="margin-top:14px; display:flex; gap:10px;">
@@ -454,34 +362,14 @@
 
         <!-- TELEGRAM BOT SIMULATOR -->
         <div class="panel">
-          <div class="panel-head">
-            <div>
-              <h3>۵. سミュلاتور ربات تلگرام COP31 (Telegram Bot Simulator)</h3>
-              <p class="muted small>ggere opportunities: TÜBİTAK, İş Bankası, Horizon Europe, ITÜ Bursları.</p>
-            </div>
-            <span class="pill pill-purple">Telegram Bot</span>
-          </div>
+          <div class="panel-head"><div><h3>۵. سミュلاتور ربات تلگرام COP31 (Telegram Bot Simulator)</h3></div><span class="pill pill-purple">Telegram Bot</span></div>
           <div class="telegram-sim">
             <div class="telegram-header">
               <div class="telegram-avatar">🤖</div>
-              <div class="telegram-title">
-                <div>Atikova COP31 Zero Waste</div>
-                <div class="telegram-sub">ر式 تلگرام اسـتاتوس آنلاین</div>
-              </div>
+              <div class="telegram-title"><div>Atikova COP31 Zero Waste</div><div class="telegram-sub">ر式 تلگرام اسـتاتوس آنلاین</div></div>
             </div>
             <div id="telegram-messages" class="telegram-messages">
-              <div class="telegram-msg telegram-bot">
-                🌿 به ربات oficiais Atikova COP31 خوش آمدید! این ربات فعال hibe, burs و sponsorluk ف refinstantها را نمایش می‌دهد.
-                <div class="telegram-time">الان</div>
-                <div class="telegram-commands">
-                  • /grants — فعال TÜBİTAK, AB و banka fonları<br>
-                  • /scholarships — دانشگاهی burs‌ها و grantها<br>
-                  • /startups — استارتاپ vitrine و نوآوری‌ها<br>
-                  • /apply — فرم شروعване کنفرانس<br>
-                  • /kag — BILGI GRAFIĞI و صفر زهبل<br>
-                  • /contact — تماس رسمی
-                </div>
-              </div>
+              <div class="telegram-msg telegram-bot">🌿 به ربات oficiais Atikova COP31 خوش آمدید! این ربات فعال hibe, burs و sponsorluk ف refinstantها را نمایش می‌دهد.<div class="telegram-time">الان</div><div class="telegram-commands">• /grants — فعال TÜBİTAK, AB و banka fonları<br>• /scholarships — دانشگاهی burs‌ها و grantها<br>• /startups — استارتاپ vitrine و نوآوری‌ها<br>• /apply — فرم شروعване کنفرانس<br>• /kag — BILGI GRAFIĞI و صفر زهبل<br>• /contact — تماس رسمی</div></div>
             </div>
             <div class="telegram-input" style="margin-top:12px; display:flex; gap:8px;">
               <input id="telegram-input" type="text" placeholder="/grants یا /scholarships..." class="telegram-input-field" />
@@ -491,60 +379,50 @@
         </div>
       </section>
 
+      <!-- TAB 4: 10 P1 KNOWLEDGE PACKS -->
+      <section id="tab-packs" class="tab-panel">
+        <div class="packs-layout">
+          <aside class="panel packs-sidebar">
+            <div class="panel-head"><h3>۱۰ بسته دانش P1</h3><span class="pill pill-emerald">۱۳ فایل در هر بسته</span></div>
+            <p class="muted small">ساختار پوشه استاندارد: <code>investors/&lt;slug&gt;/identity.md, climate_strategy.md, ..., application_questions.json &amp; evidence/verified_claims.json</code></p>
+            <div id="packs-list" class="packs-list"></div>
+          </aside>
+          <div class="panel packs-viewer">
+            <div id="pack-header" class="pack-viewer-head"></div>
+            <div id="pack-file-tabs" class="file-tabs"></div>
+            <div id="pack-file-content" class="pack-content"></div>
+          </div>
+        </div>
+      </section>
+
       <!-- TAB 5: CENTRAL KAG + SCOPED RAG + COMPARATOR -->
       <section id="tab-kagrag" class="tab-panel">
         <div class="panel">
-          <div class="panel-head">
-            <div>
-              <h3>گراف دانش مرکزی (GreenHope 7 Domain ↔ top 10 Investor COP31)</h3>
-              <p class="muted small">یک گراف دانش مرکزی — نه ۲۵ مدل مجزا. روی هر گره سرمایه‌گذار کلیک کنید تا مسیرهای domaine تایید شده GreenHope را ببینید.</p>
-            </div>
-            <span class="pill pill-blue">لایه KAG مرکزی</span>
-          </div>
+          <div class="panel-head"><div><h3>گراف دانش مرکزی (GreenHope 7 Domain ↔ top 10 Investor COP31)</h3></div><span class="pill pill-blue">لایه KAG مرکزی</span></div>
           <div id="kg-svg-wrap" class="kg-wrap"></div>
           <div id="kg-selected-info" class="kg-info-bar">روی هر گره سرمایه‌گذار بالا کلیک کنید تا مسیر دقیق KG را ببینید.</div>
         </div>
-
         <div class="split-2">
           <div class="panel">
-            <div class="panel-head">
-              <div>
-                <h3>کنسول استخراج RAG محدود مرکزی</h3>
-              </div>
-              <span class="pill pill-emerald">فیلتراسکوپ فریم‌ورک</span>
-            </div>
+            <div class="panel-head"><div><h3>کنسول استخراج RAG محدود مرکزی</h3></div><span class="pill pill-emerald">فیلتراسکوپ فریم‌ورک</span></div>
             <div class="stack-form">
-              <div class="field-row">
-                <label for="rag-scope">فیلتر استخراج (Engine مرکزی + Isolation هر سرمایه‌گذار)</label>
-                <select id="rag-scope"></select>
-              </div>
-              <div class="field-row">
-                <label for="rag-query">پرسش مبتنی بر هدف</label>
-                <input id="rag-query" type="text" value="چگونه GreenHope می‌تواند یک پیاده‌شهری ریزilience و لوله MRV را در COP31 pitches کند؟" />
-              </div>
+              <div class="field-row"><label for="rag-scope">فیلتر استخراج (Engine مرکزی + Isolation هر سرمایه‌گذار)</label><select id="rag-scope"></select></div>
+              <div class="field-row"><label for="rag-query">پرسش مبتنی بر هدف</label><input id="rag-query" type="text" value="چگونه GreenHope می‌تواند یک پیاده‌شهری ریزilience و لوله MRV را در COP31 pitches کند؟" /></div>
               <div class="preset-row">
-                <button class="chip-btn rag-preset" data-scope="inv_bbva_group" data-q="BBVA Climate Finance Hub innovation to investment cleantech deployment GreenHope" type="button">مرکز نوآوری BBVA</button>
-                <button class="chip-btn rag-preset" data-scope="inv_aiib" data-q="AIIB GGGI project preparation November 16 Turkiye climate" type="button">AIIB ۱۶ 노بر + GGGI</button>
-                <button class="chip-btn rag-preset" data-scope="inv_world_bank_ibrd" data-q="World Bank IFC guarantees private capital mobilization urban resilience" type="button">بانک جهانی / IFC</button>
-                <button class="chip-btn rag-preset" data-scope="" data-q="COP31 Startup Zone Investor Lounge 3600 m2 green zone" type="button">اسکوپ جهانی: Startup Zone</button>
+                <button class="chip rag-preset" data-scope="inv_bbva_group" data-q="BBVA Climate Finance Hub innovation to investment cleantech deployment GreenHope">مرکز نوآوری BBVA</button>
+                <button class="chip rag-preset" data-scope="inv_aiib" data-q="AIIB GGGI project preparation November 16 Turkiye climate">AIIB ۱۶ 노بر + GGGI</button>
+                <button class="chip rag-preset" data-scope="inv_world_bank_ibrd" data-q="World Bank IFC guarantees private capital mobilization urban resilience">بانک جهانی / IFC</button>
+                <button class="chip rag-preset" data-scope="" data-q="COP31 Startup Zone Investor Lounge 3600 m2 green zone">اسکوپ جهانی: Startup Zone</button>
               </div>
               <button id="btn-run-rag" class="btn btn-primary" type="button">اجرای استعلام RAG مرکزی محدود</button>
             </div>
             <div id="rag-results" class="results-list"></div>
           </div>
-
           <div class="panel">
-            <div class="panel-head">
-              <div>
-                <h3>م Compare سرمایه‌گذار KAG + RAG</h3>
-              </div>
-              <span class="pill pill-amber">رتب‌بندی مبتنی بر هدف</span>
-            </div>
+            <div class="panel-head"><div><h3>م Compare سرمایه‌گذار KAG + RAG</h3></div><span class="pill pill-amber">رتب‌بندی مبتنی بر هدف</span></div>
             <p class="muted small">مثال: <em>«چرا BBVA هدف بهتری از Ziraat Bankası برای GreenHope است؟»</em></p>
             <div class="compare-controls">
-              <select id="cmp-a"></select>
-              <span class="vs-badge">VS</span>
-              <select id="cmp-b"></select>
+              <select id="cmp-a"></select><span class="vs-badge">VS</span><select id="cmp-b"></select>
               <button id="btn-run-compare" class="btn btn-primary" type="button">مقایسه</button>
             </div>
             <div id="compare-results" class="compare-box"></div>
@@ -552,41 +430,27 @@
         </div>
       </section>
 
-      <!-- TAB 5: APPLICATION-FILLING AGENT -->
+      <!-- TAB 6: APPLICATION-FILLING AGENT -->
       <section id="tab-agent" class="tab-panel">
         <div class="panel">
           <div class="workflow-banner">
-            <div class="workflow-steps">
-              <span class="step-pill active">۱. AUTO-FILL</span>
-              <span class="arrow">→</span>
-              <span class="step-pill active">۲. REVIEW</span>
-              <span class="arrow">→</span>
-              <span class="step-pill active">۳. HUMAN APPROVE</span>
-              <span class="arrow">→</span>
-              <span class="step-pill">۴. SUBMIT</span>
-            </div>
+            <div class="workflow-steps"><span class="step-pill active">۱. AUTO-FILL</span><span class="arrow">→</span><span class="step-pill active">۲. REVIEW</span><span class="arrow">→</span><span class="step-pill active">۳. HUMAN APPROVE</span><span class="arrow">→</span><span class="step-pill">۴. SUBMIT</span></div>
             <span class="pill pill-rose">هرگز AI → SUBMIT · بدون توهم AI · محافظت IP لایه ۴</span>
           </div>
-
           <div class="agent-controls">
-            <div class="field-row grow">
-              <label for="agent-investor">سرمایه‌گذار هدف</label>
-              <select id="agent-investor"></select>
-            </div>
+            <div class="field-row grow"><label for="agent-investor">سرمایه‌گذار هدف</label><select id="agent-investor"></select></div>
             <button id="btn-agent-draft" class="btn btn-primary" type="button">تولیدмедپ</button>
             <button id="btn-agent-approve-all" class="btn btn-secondary" type="button">تایید همه فیلدهای تایید شده</button>
             <button id="btn-agent-export" class="btn btn-zip" type="button">صـدر JSON</button>
           </div>
-
           <div class="preset-row">
             <span class="role-label">اهداف تست سریع:</span>
-            <button class="chip-btn agent-preset" data-inv="inv_bbva_group" type="button">BBVA (P1 Tier A)</button>
-            <button class="chip-btn agent-preset" data-inv="inv_aiib" type="button">AIIB (۱۶ آذر)</button>
-            <button class="chip-btn agent-preset" data-inv="inv_world_bank_ibrd" type="button">بانک جهانی</button>
-            <button class="chip-btn agent-preset" data-inv="inv_meridiam" type="button">Meridiam (بنیادی)</button>
-            <button class="chip-btn agent-preset" data-inv="inv_siemens" type="button">Siemens (تست حمایتی supporter)</button>
+            <button class="chip agent-preset" data-inv="inv_bbva_group">BBVA (P1 Tier A)</button>
+            <button class="chip agent-preset" data-inv="inv_aiib">AIIB (۱۶ آذر)</button>
+            <button class="chip agent-preset" data-inv="inv_world_bank_ibrd">بانک جهانی</button>
+            <button class="chip agent-preset" data-inv="inv_meridiam">Meridiam (بنیادی)</button>
+            <button class="chip agent-preset" data-inv="inv_siemens">Siemens (تست حمایتی supporter)</button>
           </div>
-
           <div id="agent-warning" class="alert alert-danger hidden"></div>
           <div id="agent-summary" class="agent-summary"></div>
           <div id="agent-fields" class="agent-fields-list"></div>
@@ -594,86 +458,34 @@
         </div>
       </section>
 
-      <!-- TAB 6: INVESTOR CRM PIPELINE -->
+      <!-- TAB 7: CRM PIPELINE -->
       <section id="tab-crm" class="tab-panel">
         <div class="panel">
-          <div class="panel-head">
-            <div>
-              <h3>CRM پیگیری درخواست و ارتباط سرمایه‌گذار COP31</h3>
-              <p class="muted small">پیگیری هر سرمایه‌گذار COP31 از Pack Ready → Draft Auto-Filled → Human Approved → Submitted → Meeting Booked → Partnered. به طور خودکار با estreia درخواست همگام می‌شود و هر آپدیت در زنجیره SHA-256 ثبت می‌شود.</p>
-            </div>
-            <div class="inline-actions">
-              <a class="btn btn-outline btn-sm" href="/api/download/crm?format=csv" download>📥 صادرات CRM (.csv)</a>
-              <a class="btn btn-outline btn-sm" href="/api/download/crm?format=json" download>📥 صادرات CRM (.json)</a>
-            </div>
-          </div>
-
+          <div class="panel-head"><div><h3>CRM پیگیری درخواست و ارتباط سرمایه‌گذار COP31</h3></div><div class="inline-actions"><a class="btn btn-outline btn-sm" href="/api/download/crm?format=csv" download>📥 صادرات CRM (.csv)</a><a class="btn btn-outline btn-sm" href="/api/download/crm?format=json" download>📥 صادرات CRM (.json)</a></div></div>
           <div id="crm-stage-cards" class="crm-stage-grid"></div>
-
           <div class="filter-bar" style="margin-top:14px;">
-            <input id="crm-search" type="search" placeholder="جستجوی CRM بر اساس نهاد، مالک، مکان COP31 (مرکز BBVA، AIIB، Startup Zone)، یا اقدام بعدی..." />
-            <select id="crm-filter-stage">
-              <option value="">تمام لایه‌های لوله</option>
-            </select>
-            <select id="crm-filter-priority">
-              <option value="">تمام اولویت‌ها</option>
-              <option value="P1">فقط اهداف P1</option>
-              <option value="P2">فقط P2</option>
-              <option value="P3">فقط P3</option>
-            </select>
+            <input id="crm-search" type="search" placeholder="جستجوی CRM بر اساس نهاد، مالک، مکان COP31..." />
+            <select id="crm-filter-stage"><option value="">تمام لایه‌های لوله</option></select>
+            <select id="crm-filter-priority"><option value="">تمام اولویت‌ها</option><option value="P1">فقط اهداف P1</option><option value="P2">فقط P2</option><option value="P3">فقط P3</option></select>
             <button id="crm-clear-filters" class="btn btn-secondary btn-sm" type="button">بازنشانی فیلترها</button>
           </div>
-
-          <div class="table-meta">
-            <span id="crm-count-label" class="muted">نمایش ۶۶ ವی پیگیری شده COP31</span>
-            <span id="crm-save-toast" class="pill pill-emerald hidden">✓ ذخیره شد</span>
-          </div>
-
-          <div class="table-wrap">
-            <table class="data-table">
-              <thead>
-                <tr>
-                  <th>نیداد</th>
-                  <th>مرحله لوله (به‌روزرسانی سریع)</th>
-                  <th>تاریخ هدف و مالک</th>
-                  <th>مکان / کانال COP31</th>
-                  <th>اقدام بعدی و یادداشت‌ها</th>
-                  <th>عملیات</th>
-                </tr>
-              </thead>
-              <tbody id="crm-tbody"></tbody>
-            </table>
-          </div>
+          <div class="table-meta"><span id="crm-count-label" class="muted">نمایش ۶۶ Վի پیگیری شده COP31</span><span id="crm-save-toast" class="pill pill-emerald hidden">✓ ذخیره شد</span></div>
+          <div class="table-wrap"><table class="data-table"><thead><tr><th>نیداد</th><th>مرحله لوله (به‌روزرسانی سریع)</th><th>تاریخ هدف و مالک</th><th>مکان / کانال COP31</th><th>اقدام بعدی و یادداشت‌ها</th><th>عملیات</th></tr></thead><tbody id="crm-tbody"></tbody></table></div>
         </div>
       </section>
 
-      <!-- TAB 7: GREENHOPE_MASTER SINGLE SOURCE OF TRUTH -->
+      <!-- TAB 8: GREENHOPE_MASTER -->
       <section id="tab-master" class="tab-panel">
         <div class="panel">
-          <div class="panel-head">
-            <div>
-              <h3>GREENHOPE_MASTER — منبع صدق</h3>
-              <p class="muted small">هر درخواست اتوماتیک صرفاً از این رجیستری تایید شده می‌خواند. مقادیر مفقود به جای توهم AI، <code>MISSING_INFORMATION / ASK_USER</code> برمی‌گردند. رازهای سطح ۴ ReSTRICTED به طور دائم قفل‌اند.</p>
-            </div>
-            <span class="pill pill-emerald">همگام‌سازی زنده با estreia درخواست</span>
-          </div>
+          <div class="panel-head"><div><h3>GREENHOPE_MASTER — منبع صدق</h3></div><span class="pill pill-emerald">همگام‌سازی زنده با estreia درخواست</span></div>
           <div id="master-fields-grid" class="master-grid"></div>
         </div>
       </section>
 
-      <!-- TAB 8: SECURITY VAULT, 4-TIER IP PROTECTION & BACKUP CENTER -->
+      <!-- TAB 9: SECURITY VAULT & BACKUP -->
       <section id="tab-security" class="tab-panel">
         <div class="panel backup-panel">
-          <div class="panel-head">
-            <div>
-              <h3>📦 مرکز بکاپ و صادرات کامل پروژه</h3>
-              <p class="muted small">شامل کد backend پایتون کامل، اپلیکیشن وب، ۶۶ 엑سل/CSV/JSON رجیستری، ۱۰ بسته دانش P1، کرمIP AES-256-GCM، داده‌های CRM وpytest 스위ت.</p>
-            </div>
-            <div class="inline-actions">
-              <button id="btn-rebuild-zip" class="btn btn-secondary btn-sm" type="button">🔄 بازسازی ZIP بکاپ تازه</button>
-              <a class="btn btn-zip btn-sm" href="/api/download/project.zip" download>📦 دانلود ZIP کامل پروژه</a>
-            </div>
-          </div>
+          <div class="panel-head"><div><h3>📦 مرکز بکاپ و صادرات کامل پروژه</h3></div><div class="inline-actions"><button id="btn-rebuild-zip" class="btn btn-secondary btn-sm" type="button">🔄 بازسازی ZIP بکاپ تازه</button><a class="btn btn-zip btn-sm" href="/api/download/project.zip" download>📦 دانلود ZIP کامل پروژه</a></div></div>
           <div id="backup-info-view" class="backup-meta-grid"></div>
           <div class="inline-actions" style="margin-top:12px;">
             <a class="btn btn-outline btn-xs" href="/api/download/excel" download>📊 엑سل ۶۶ نهاد (.xlsx)</a>
@@ -682,68 +494,21 @@
             <a class="btn btn-outline btn-xs" href="/api/download/json" download>🧩 رجیستری (.json)</a>
           </div>
         </div>
-
         <div class="split-2">
-          <div class="panel">
-            <div class="panel-head">
-              <div>
-                <h3>وضعیت Cryptographic Vault مرحله ۱</h3>
-              </div>
-              <button id="btn-verify-vault" class="btn btn-primary btn-sm" type="button">اجرای تایید رمز زنده</button>
-            </div>
-            <div id="vault-verify-banner" class="alert alert-success hidden"></div>
-            <div id="vault-manifest-view"></div>
-          </div>
-
-          <div class="panel">
-            <div class="panel-head">
-              <div>
-                <h3>ماتریس حفاظت IP لایه ۴ anti-copying</h3>
-              </div>
-              <span class="pill pill-rose">م Prevent leaked</span>
-            </div>
-            <div id="ip-tiers-view"></div>
-          </div>
+          <div class="panel"><div class="panel-head"><div><h3>وضعیت Cryptographic Vault مرحله ۱</h3></div><button id="btn-verify-vault" class="btn btn-primary btn-sm" type="button">اجرای تایید رمز زنده</button></div><div id="vault-verify-banner" class="alert alert-success hidden"></div><div id="vault-manifest-view"></div></div>
+          <div class="panel"><div class="panel-head"><div><h3>ماتریس حفاظت IP لایه ۴ anti-copying</h3></div><span class="pill pill-rose">م Prevent leaked</span></div><div id="ip-tiers-view"></div></div>
         </div>
-
-        <div class="panel">
-          <div class="panel-head">
-            <h3>زنجیره SHA-256 hash-chained ant-tamper</h3>
-            <span id="audit-chain-badge" class="pill pill-emerald">زنجیره معتبر</span>
-          </div>
-          <div class="table-wrap">
-            <table class="data-table">
-              <thead>
-                <tr>
-                  <th>ردیف</th>
-                  <th>زمانی (UTC)</th>
-                  <th> بازیگر و نقش</th>
-                  <th>عملیات</th>
-                  <th>نتیجه</th>
-                  <th>جزئیات</th>
-                  <th>SHA-256 ورودی</th>
-                </tr>
-              </thead>
-              <tbody id="audit-tbody"></tbody>
-            </table>
-          </div>
-        </div>
+        <div class="panel"><div class="panel-head"><h3>زنجیره SHA-256 hash-chained ant-tamper</h3><span id="audit-chain-badge" class="pill pill-emerald">زنجیره معتبر</span></div><div class="table-wrap"><table class="data-table"><thead><tr><th>ردیف</th><th>زمانی (UTC)</th><th> بازیگر و نقش</th><th>عملیات</th><th>نتیجه</th><th>جزئیات</th><th>SHA-256 ورودی</th></tr></thead><tbody id="audit-tbody"></tbody></table></div></div>
       </section>
     </main>
   </div>
 
-  <!-- MODAL FOR QUICK ENTITY INSPECTION -->
+  <!-- MODAL -->
   <div id="entity-modal" class="modal-backdrop hidden">
-    <div class="modal-card">
-      <div class="modal-head">
-        <h3 id="modal-title">جزئیات نهاد</h3>
-        <button id="modal-close" class="btn btn-ghost btn-sm" type="button">✕ بستن</button>
-      </div>
-      <div id="modal-body" class="modal-body"></div>
-    </div>
+    <div class="modal-card"><div class="modal-head"><h3 id="modal-title">جزئیات نهاد</h3><button id="modal-close" class="btn btn-ghost btn-sm" type="button">✕ بستن</button></div><div id="modal-body" class="modal-body"></div></div>
   </div>
 
-  <!-- TOAST NOTIFICATION -->
+  <!-- TOAST -->
   <div id="toast" class="toast hidden">عملیات با موفقیت انجام شد</div>
 
   <script src="/static/app.js"></script>
