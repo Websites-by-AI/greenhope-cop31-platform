@@ -1026,15 +1026,15 @@ async function runWasteFundDemo() {
   const resultBox = document.getElementById("waste-fund-result");
   resultBox.classList.remove("hidden");
   resultBox.className = "alert alert-info";
-  resultBox.textContent = "در حال اجرای نسخه نمایشی صندوق مدیریت زهبل و متان COP31...";
+  resultBox.textContent = "در حال اجرای نسخه نمایشی صندوق مدیریت پسماند و متان COP31...";
   try {
     const res = await apiFetch("/api/me");
-    showToast("نسخه نمایشی فعال شد — صندوق متان و زهبل $۴۸۰M (COP31 آنتالیا) آماده است.", "success");
+    showToast("نسخه نمایشی فعال شد — صندوق متان و پسماند $۴۸۰M (COP31 آنتالیا) آماده است.", "success");
     resultBox.innerHTML = `
       <strong>نسخه نمایشی فعال شد ✓</strong><br>
-      صندوق مدیریت زهبل و متان — COP31 آنتالیا<br>
+      صندوق مدیریت پسماند و متان — COP31 آنتالیا<br>
       مبلغ: $۴۸۰ میلیون (تعهد خیراهان برای کاهش متان)<br>
-      هدف: کاهش فوری زهبل-derived متان (اولویت اول Turkiye)<br>
+      هدف: کاهش فوری پسماند-derived متان (اولویت اول Turkiye)<br>
       وضعیت: آماده برای پائل Atikova + Sütline AI<br>
       کاربر: ${res.user?.name || "نمایشی"} (${res.user?.role || "ADMIN"})
     `;
@@ -1049,13 +1049,13 @@ async function runWasteFundDetails() {
   resultBox.classList.remove("hidden");
   resultBox.className = "alert alert-info";
   try {
-    showToast("جزئیات صندوق مدیریت زهبل و متان لود شد.", "success");
+    showToast("جزئیات صندوق مدیریت پسماند و متان لود شد.", "success");
     resultBox.innerHTML = `
-      <strong>جزئیات صندوق مدیریت زهبل و متان — COP31 آنتالیا</strong><br><br>
+      <strong>جزئیات صندوق مدیریت پسماند و متان — COP31 آنتالیا</strong><br><br>
       • مبلغ تعهد: $۴۸۰ میلیون دلار (خیراهان، COP31)<br>
-      • متمرکز بر: کاهش زهبل-derived متان (اولویت اول Turkiye)<br>
+      • متمرکز بر: کاهش پسماند-derived متان (اولویت اول Turkiye)<br>
       • برنامه: Super Pollutant Country Action Accelerator — $۲۵M، ۷ کشور<br>
-      • پیوند پائل: Atikova (MRV دیجیتال زهبل→بیوگاز) + Sütline AI (هوش مصنوعی زهبل و تجارت)<br>
+      • پیوند پائل: Atikova (MRV دیجیتال پسماند→بیوگاز) + Sütline AI (هوش مصنوعی پسماند و تجارت)<br>
       • مکان displayed: COP31 Green Zone + Brazil Pavilion (Pavilion D605, Hall B2)<br>
       • تاریخ: ۹–۲۰ نوامبر ۲۰۲۶، آنتالیا اکسپو سنتر<br>
       •상에서: zerowasteфон드، IFCCT، GRA/IRENA (Global Renewables Hub)
