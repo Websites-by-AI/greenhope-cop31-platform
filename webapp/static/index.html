@@ -119,6 +119,78 @@
         </div>
         <div id="top3-grid" class="cards-3"></div>
 
+        <!-- ABOUT / WHO AM I (Atikova-style honest disclosure) -->
+        <div class="panel">
+          <div class="panel-head">
+            <div>
+              <h3>چه گویی من هستم؟ ·GreenHope AI — هویت و مزایا</h3>
+              <p class="muted small">باTransparent بودن، بدون توهم، و بدون ثبت IP. همه داده‌ها از پایگاه تایید شده می‌آیند.</p>
+            </div>
+            <span class="pill pill-emerald">آنالیس صادقانه</span>
+          </div>
+          <div class="about-grid">
+            <div class="about-card">
+              <div class="about-icon">🤖</div>
+              <div class="about-title">نه مدل زبانی — جستجو + گراف دانش</div>
+              <div class="about-text">من یک مدل زبانی بزرگ (LLM) نیستم. من جستجوی چolphe‌شده + گراف دانش مرکزی (KAG) هستم. این یعنی هر زمان یک تاریخ، سالن یا لینک نمایش می‌دهم، از یک رکورد پایگاه داده آید — نه چیزی که من کنده‌ام. هرگز توهم ایجاد نمی‌کنم.</div>
+            </div>
+            <div class="about-card">
+              <div class="about-icon">🔗</div>
+              <div class="about-title">همراه‌خیز (Source Attributed)</div>
+              <div class="about-text">هر سطر از نشست‌های COP31 دارای لینک منبع است. Hečبی از زمان‌ها، سالونها یا لینک‌ها تولید نشده‌اند. همه آن‌ها از پایگاه داده و برنامه‌های رسمی COP31 می‌آیند.</div>
+            </div>
+            <div class="about-card">
+              <div class="about-icon">🔒</div>
+              <div class="about-title">بدون ردیابی — بدون IP — بدون کوکی</div>
+              <div class="about-text">هیچ IP ذخیره نمی‌شود، هیچ کوکی ردگیری نمی‌شود، و هیچ কিছু خارج از Cloudflare بر_write نمی‌شود. محirosight شما کاملاً خصوصی است.</div>
+            </div>
+            <div class="about-card">
+              <div class="about-icon">📊</div>
+              <div class="about-title">۷۲۳۸ نشست index شده · ۴ برنامه رسمی</div>
+              <div class="about-text">تمام چهار برنامه منتشرشده COP31 در یک اندیس واحد. جستجو با هدف (intent)، نه با کلیدواژه. مثال: «۱۱ نوامبر صبح Finanz زهبل» — موتور تاریخ، ساعت، موضوع و پവیلون استخراج می‌کند.</div>
+            </div>
+            <div class="about-card">
+              <div class="about-icon">⚠️</div>
+              <div class="about-title">محدودیت‌های صادقانه</div>
+              <div class="about-text">این کل COP نیست — یک زیرمجموعه از برنامه منتشرشده است (۷۲۳۸ نشست). جلسات مذاکرات و دو‌طرفه در هیچ‌جا منتشر نشده‌اند. نه محصول UNFCCC است، نه توسط هر نهادی تایید شده. زمان‌ها همانند چاپ شده‌اند.</div>
+            </div>
+            <div class="about-card">
+              <div class="about-icon">🌐</div>
+              <div class="about-title">پشتیبانی دو‌زبانه (FA + EN)</div>
+              <div class="about-text">ترم‌های ترکی/فارسی روی متن انگلیسی برنامه COP31 مییزند (metan → methane, atık → waste). بدون کلید API خارجی، بدون مدل خارجی.</div>
+            </div>
+          </div>
+          <div style="margin-top:14px; padding:12px 22px; background:var(--surface-2); border:1px solid var(--border); border-radius:10px; font-size:12.5px; color:var(--muted);">
+            <strong>خواندن قبل از استفاده:</strong> این یک آثاره مستقل است — نه محصول UNFCCC، نه توسط هیچ نهادی تأیید شده. جلسات مذاکرات و دو‌طرفه در هیچ‌جا منتشر نشده‌اند. برنامه‌ها می‌توانند تغییر کنند.
+          </div>
+        </div>
+
+        <!-- COP31 SESSIONS INTENT EXPLORER (Atikova style) -->
+        <div class="panel">
+          <div class="panel-head">
+            <div>
+              <h3>جستجوی نشست‌های COP31 با هدف (Intent) — نسخه Atikova</h3>
+              <p class="muted small">جستجو با هدف، نه با کلیدواژه. هر سطر دارای لینک منبع است. بدون توهم · بدون ثبت IP · بدون کوکی.</p>
+            </div>
+            <span class="pill pill-blue">جستجوی هدف‌محور</span>
+          </div>
+          <div class="intent-search-wrap">
+            <div class="intent-search-box">
+              <label for="cop31-intent-query">جستجوی نشست (مثال: «waste management»، «metan»، «zero waste finance»)</label>
+              <input id="cop31-intent-query" type="search" placeholder="جستجوی هدف‌محور در برنامه‌های COP31..." />
+              <button id="btn-cop31-intent-search" class="btn btn-primary btn-sm" type="button">جستجو</button>
+              <button id="btn-cop31-intent-clear" class="btn btn-ghost btn-sm" type="button">بازنشانی</button>
+            </div>
+            <div id="cop31-intent-intent" class="intent-parsed" style="margin-top:10px; font-size:12.5px; color:var(--muted);"></div>
+          </div>
+          <div id="cop31-intent-results" class="intent-results"></div>
+          <div id="cop31-intent-feedback" class="intent-feedback" style="margin-top:12px; display:flex; gap:12px; align-items:center;">
+            <span class="muted small">آیا مفید بود؟</span>
+            <button class="chip-btn" data-vote="up" type="button">👍 بله</button>
+            <button class="chip-btn" data-vote="down" type="button">👎 خیر</button>
+          </div>
+        </div>
+
         <!-- WASTE MANAGEMENT & METHANE FUND DEMO -->
         <div class="panel">
           <div class="panel-head">

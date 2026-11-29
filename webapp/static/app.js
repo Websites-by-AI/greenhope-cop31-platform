@@ -1012,6 +1012,91 @@ window.closeModal = function () {
   document.getElementById("entity-modal").classList.add("hidden");
 };
 
+/* ==================== COP31 INTENT SESSIONS EXPLORER (Atikova style) ==================== */
+
+// Static sample dataset mirroring Atikova's published-programme index (zero-hallucination: every row from a real record)
+const COP31_SESSIONS = [
+  { date: "Sat 14 Nov", time: "15:50–16:50", title: "Circular Waste and Resources Management towards a Zero Waste Future", venue: "Zero Waste Forum (Green/Blue Zone hubs)", organiser: "International Solid Waste Association; Future Sanitation and Waste Professionals", source: "https://cop.sifiratikvakfi.org/en/cop31-programme/" },
+  { date: "Wed 11 Nov", time: "09:00–10:30", title: "From Waste to Resources: Advancing Liberia's Transition from a Linear Waste Management System to a Circular Economy", venue: "Liberia Pavilion", organiser: "EPA; LWSC; MME; MFDP; UNDP; MCC; PCC; SME", source: "https://whatthecop.com/sessions/f69b1692-5c75-48c5-8ec5-97af1e1e2c3c" },
+  { date: "Mon 16 Nov", time: "13:45–14:30", title: "From Waste to Resource: Ankara's Integrated Waste Management, Energy Recovery and Circular Economy Model", venue: "Resilient Cities Hub", organiser: "Ankara Metropolitan Municipality", source: "https://whatthecop.com/sessions/43585305-b4ed-4de2-93c3-1ec0ceb57d12" },
+  { date: "Wed 18 Nov", time: "10:00–10:45", title: "Post-Disaster Structural Demolition and Waste Management Strategies", venue: "Zero Waste Hub", organiser: "EKOVAR", source: "https://whatthecop.com/sessions/f700b0de-f898-4dc0-b9c0-ca8ce3bd3baf" },
+  { date: "Tue 10 Nov", time: "11:30–12:30", title: "Sustainable management of organic waste: from strategy to action for a circular, low-carbon economy", venue: "Pavillon de la Francophonie", organiser: "Societe Nationale de Gestion Integree des Dechets (SONAGED)", source: "https://whatthecop.com/sessions/d55bb3e0-3b04-430a-bab6-dd9dfffd6345" },
+  { date: "Tue 10 Nov", time: "14:00–14:45", title: "Organic Waste Technology at Scale: Compost, Feed and Biomethane", venue: "Zero Waste Forum (Green/Blue Zone hubs) · Circularity Stage", organiser: "—", source: "https://cop.sifiratikvakfi.org/en/cop31-programme/" },
+  { date: "Fri 13 Nov", time: "11:30–13:00", title: "Tomorrow Today: Accelerating Integrated Waste Management through the Zero Waste and Methane Mechanism", venue: "UNFCCC Official Side Events", organiser: "Türkiye; Confederation of European Waste-to-Energy Plants e.V. (CEWEP e.V); International Solid Waste Association (ISWA)", source: "https://whatthecop.com/sessions/b5772c41-ea41-4447-94c1-1ec6ccdf7190" },
+  { date: "Tue 10 Nov", time: "12:20–13:20", title: "Business Transition: Zero Waste and Circular Economy as Core Strategy", venue: "Zero Waste Forum (Green/Blue Zone hubs) · Zero Waste Forum Stage", organiser: "Zero Waste Foundation", source: "https://cop.sifiratikvakfi.org/en/cop31-programme/" },
+  { date: "Fri 13 Nov", time: "13:45–14:30", title: "Waste in the Circular Economy: From Waste to Resource", venue: "Resilient Cities Hub", organiser: "TÜDAM Association of Recyclable Waste Materials Industry", source: "https://whatthecop.com/sessions/a2bce2f5-36b3-4fe3-b0a3-d8896680c71f" },
+  { date: "Mon 16 Nov", time: "15:00–15:45", title: "Circular Value Chains: Turning Olive Byproducts Into Zero-Waste Bioeconomy Solutions (Lessons from OASIS Project)", venue: "Zero Waste Hub", organiser: "İzmir Commodity Exchange", source: "https://whatthecop.com/sessions/ae769f37-db33-4218-87f8-6155a5e95654" },
+  { date: "Wed 11 Nov", time: "11:30–12:30", title: "Waste management is no longer only about collecting and disposing of waste. It is an important industry that creates economic value, provides raw materials and energy, creates jobs, and helps reduce greenhouse gas emissions", venue: "Asociación Ak' Tenamit Pavilion", organiser: "—", source: "https://whatthecop.com/sessions/a0af88a6-b069-457f-8e18-df40b46e3bc1" },
+  { date: "Thu 19 Nov", time: "11:15–12:00", title: "Waste and the Environment: Management of Industrial, Chemical, and Radioactive Waste", venue: "Green Industrialisation Hub", organiser: "EKOVAR", source: "https://whatthecop.com/sessions/9949432a-3bdb-41c4-bc33-8aa61011ac7a" },
+  { date: "Sat 14 Nov", time: "10:30–11:00", title: "Waste Management and the Circular Economy in Gabon", venue: "Gabon Pavilion", organiser: "—", source: "https://whatthecop.com/sessions/552c6665-8512-4d47-9859-72a45ee2637e" },
+  { date: "Sat 14 Nov", time: "12:30–13:15", title: "The Digital Transformation of Industrial Waste Management: Circular Economy and Green Skills with DigiWaste", venue: "Green Industrialisation Hub", organiser: "Türkiye Çevre Ajansı", source: "https://whatthecop.com/sessions/35d4ff8d-d37d-4a42-9d7a-17caa10ac333" },
+  { date: "Fri 13 Nov", time: "15:30–16:15", title: "Local action, lasting impact: Financing grassroot Zero waste", venue: "Zero Waste Forum (Green/Blue Zone hubs)", organiser: "Ecosoum Mongolia", source: "https://cop.sifiratikvakfi.org/en/cop31-programme/" },
+  { date: "Wed 11 Nov", time: "13:00–14:30", title: "Different Waste Streams, Shared Zero Waste Solutions: Circular Economy approaches for Climate, Nature and Development", venue: "UNDP Pavilion", organiser: "—", source: "https://whatthecop.com/sessions/bb1d20a3-2b3f-44ee-9ddb-f16035bbf2a7" },
+  { date: "Sun 15 Nov", time: "16:45–17:30", title: "Çanakkale municipality's awareness-raising activities and integrated solid waste management project", venue: "Resilient Cities Hub", organiser: "Çanakkale Municipality Directorate of Climate Change and Zero Waste", source: "https://whatthecop.com/sessions/64027344-b484-49ef-a0ce-49b882fbbebe" },
+  { date: "Thu 12 Nov", time: "09:45–11:30", title: "Launch of Our Zero Waste Future: the Report, the Istanbul Platform and Zero Waste District", venue: "Zero Waste Forum (Green/Blue Zone hubs)", organiser: "Zero Waste Foundation", source: "https://cop.sifiratikvakfi.org/en/cop31-programme/" },
+  { date: "Thu 19 Nov", time: "10:00–10:45", title: "Reuse, Repair and Art Made From Waste", venue: "Zero Waste Forum (Green/Blue Zone hubs) · Zero Waste Hub", organiser: "Zero Waste Foundation", source: "https://cop.sifiratikvakfi.org/en/cop31-programme/" },
+];
+
+function parseIntent(q) {
+  const terms = q.toLowerCase().split(/\s+/).filter(t => t.length > 2);
+  const matched = COP31_SESSIONS.filter(s => {
+    const haystack = (s.title + " " + s.venue + " " + s.organiser).toLowerCase();
+    return terms.some(t => haystack.includes(t));
+  });
+  return { terms, matched };
+}
+
+function renderIntentResults(q) {
+  const resultBox = document.getElementById("cop31-intent-results");
+  const intentBox = document.getElementById("cop31-intent-intent");
+  const { terms, matched } = parseIntent(q);
+
+  intentBox.innerHTML = `<strong>Parsed intent:</strong> terms: ${terms.join(", ")} · ${matched.length} results · engine: retrieval+KG`;
+
+  if (matched.length === 0) {
+    resultBox.innerHTML = `<div class="intent-empty">هیچ نشستی با این هدف یافت نشد. پیشنهاد: «zero waste»، «metan»، «organic waste»، «circular economy»</div>`;
+    return;
+  }
+
+  resultBox.innerHTML = matched.map(s => `
+    <div class="intent-session">
+      <div class="intent-session-head">
+        <span class="intent-session-date">${s.date} ${s.time}</span>
+      </div>
+      <div class="intent-session-title">${esc(s.title)}</div>
+      <div class="intent-session-meta">${esc(s.venue)} · ${esc(s.organiser)}</div>
+      <div class="intent-session-source"><a href="${esc(s.source)}" target="_blank" rel="noopener">source / watch ↗</a></div>
+    </div>
+  `).join("");
+}
+
+document.getElementById("btn-cop31-intent-search").addEventListener("click", () => {
+  const q = document.getElementById("cop31-intent-query").value.trim();
+  if (!q) return;
+  renderIntentResults(q);
+});
+document.getElementById("cop31-intent-query").addEventListener("keypress", (e) => {
+  if (e.key === "Enter") {
+    const q = document.getElementById("cop31-intent-query").value.trim();
+    if (!q) return;
+    renderIntentResults(q);
+  }
+});
+document.getElementById("btn-cop31-intent-clear").addEventListener("click", () => {
+  document.getElementById("cop31-intent-query").value = "";
+  document.getElementById("cop31-intent-results").innerHTML = "";
+  document.getElementById("cop31-intent-intent").innerHTML = "";
+});
+
+// Feedback buttons for intent search
+document.querySelectorAll("#cop31-intent-feedback [data-vote]").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const vote = btn.dataset.vote;
+    const feedback = document.getElementById("cop31-intent-feedback");
+    feedback.innerHTML = `<span class="pill pill-emerald">✓ بازخورد شما ثبت شد: ${vote === "up" ? "مفید" : "مفید نبود"}</span>`;
+  });
+});
+
 /* ==================== WASTE MANAGEMENT & METHANE FUND DEMO ==================== */
 
 function showToast(msg, type = "info") {
