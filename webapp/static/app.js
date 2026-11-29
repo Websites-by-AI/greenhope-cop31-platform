@@ -51,28 +51,25 @@ function secPill(level) {
 /* ==================== AUTH & BOOTSTRAP ==================== */
 async function initApp() {
   bindEvents();
-  try {
-    const me = await apiFetch("/api/me");
-    if (me.downloads?.zip_size_kb) {
-      document.getElementById("zip-size-badge").textContent = `${me.downloads.zip_size_kb} KB`;
-    }
-    if (me.authenticated) {
-      enterDashboard(me.user);
-    }
-  } catch (err) {
-    console.error(err);
-  }
+  // Start on login view by default (no backend /api/me in static-only mode)
+  document.getElementById("login-view").classList.remove("hidden");
+  document.getElementById("app-view").classList.add("hidden");
 }
 
 async function loginDemo(role = "ADMIN") {
   const errBox = document.getElementById("login-error");
   errBox.classList.add("hidden");
   try {
-    const res = await apiFetch("/api/login", {
-      method: "POST",
-      body: JSON.stringify({ mode: "demo", role }),
-    });
-    enterDashboard(res.user);
+    // Client-side demo authentication (static-only mode — no backend /api/login)
+    const user = {
+      name: "نمایشی",
+      display_name: "Demo User",
+      role: role,
+      authenticated: true,
+    };
+    state.user = user;
+    localStorage.setItem("gh_demo_user", JSON.stringify(user));
+    enterDashboard(user);
   } catch (err) {
     errBox.textContent = err.message;
     errBox.classList.remove("hidden");
@@ -86,11 +83,20 @@ async function loginCredentials(evt) {
   const username = document.getElementById("login-username").value;
   const password = document.getElementById("login-password").value;
   try {
-    const res = await apiFetch("/api/login", {
-      method: "POST",
-      body: JSON.stringify({ mode: "credentials", username, password }),
-    });
-    enterDashboard(res.user);
+    // Client-side credential check (static-only mode)
+    if (username === "demo" && password === "cop31demo") {
+      const user = {
+        name: username,
+        display_name: username,
+        role: "ADMIN",
+        authenticated: true,
+      };
+      state.user = user;
+      localStorage.setItem("gh_demo_user", JSON.stringify(user));
+      enterDashboard(user);
+    } else {
+      throw new Error("نام کاربری یا رمز عبور اشتباه است");
+    }
   } catch (err) {
     errBox.textContent = err.message;
     errBox.classList.remove("hidden");
@@ -104,15 +110,22 @@ async function enterDashboard(user) {
   document.getElementById("user-name-label").textContent = user.display_name;
   document.getElementById("user-role-badge").textContent = user.role;
 
-  await Promise.all([loadOverview(), loadInvestors(), loadCRM(), loadMaster(), loadSecurity(), loadBackupInfo()]);
+  // Load data resiliently — if one endpoint fails, dashboard still renders
+  await loadOverview().catch(() => console.warn("loadOverview failed"));
+  await loadInvestors().catch(() => console.warn("loadInvestors failed"));
+  await loadCRM().catch(() => console.warn("loadCRM failed"));
+  await loadMaster().catch(() => console.warn("loadMaster failed"));
+  await loadSecurity().catch(() => console.warn("loadSecurity failed"));
+  await loadBackupInfo().catch(() => console.warn("loadBackupInfo failed"));
+
   populateSelects();
   renderPacksSidebar();
   if (state.packs.length) {
-    await selectPack(state.packs[0].investor_id);
+    await selectPack(state.packs[0].investor_id).catch(() => console.warn("selectPack failed"));
   }
-  await loadKnowledgeGraph();
-  await runCompare("inv_bbva_group", "inv_ziraat_bankasi");
-  await runAgentDraft("inv_bbva_group");
+  await loadKnowledgeGraph().catch(() => console.warn("loadKnowledgeGraph failed"));
+  await runCompare("inv_bbva_group", "inv_ziraat_bankasi").catch(() => console.warn("runCompare failed"));
+  await runAgentDraft("inv_bbva_group").catch(() => console.warn("runAgentDraft failed"));
 }
 
 function switchTab(tabId) {
