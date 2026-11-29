@@ -7,6 +7,7 @@
   --border-glow: rgba(16, 185, 129, 0.25);
   --text: #f3f6fa;
   --muted: #9fb3c8;
+  --text-light: #cbd5e1;
   --emerald: #10b981;
   --emerald-glow: rgba(16, 185, 129, 0.4);
   --emerald-dark: #047857;
@@ -653,3 +654,58 @@ a:hover { color: #22d3ee; text-decoration: underline; }
 .alert-info { border-left-color: var(--blue); background: rgba(36,99,235,0.08); color: #93c5fd; }
 .alert-success { border-left-color: var(--emerald); background: rgba(16,185,129,0.08); color: #6ee7b7; }
 .alert-danger { border-left-color: var(--rose); background: rgba(239,68,68,0.08); color: #fca5a5; }
+
+/* ---------- WASTE MANAGEMENT & METHANE FUND DEMO ---------- */
+.fund-demo-card {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  padding: 24px 26px;
+  background: linear-gradient(135deg, rgba(16,185,129,0.06), rgba(5,150,105,0.04));
+  border: 1px solid rgba(16,185,129,0.2);
+  border-radius: 14px;
+  margin-top: 14px;
+}
+.fund-info {
+  flex: 1;
+  min-width: 0;
+}
+.fund-amount {
+  font-size: 30px;
+  font-weight: 800;
+  color: var(--emerald);
+  letter-spacing: -1px;
+}
+.fund-label {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 6px;
+}
+.fund-focus {
+  font-size: 12px;
+  color: var(--text-light);
+  margin-top: 4px;
+}
+.fund-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex-shrink: 0;
+}
+.fund-actions .btn {
+  min-width: 200px;
+  justify-content: center;
+}
+.toast {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+  padding: 12px 24px;
+  border-radius: 10px;
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+.toast.hidden { display: none; }

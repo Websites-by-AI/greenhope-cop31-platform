@@ -1012,6 +1012,60 @@ window.closeModal = function () {
   document.getElementById("entity-modal").classList.add("hidden");
 };
 
+/* ==================== WASTE MANAGEMENT & METHANE FUND DEMO ==================== */
+
+function showToast(msg, type = "info") {
+  const toast = document.getElementById("toast");
+  toast.textContent = msg;
+  toast.className = `toast ${type === "success" ? "alert-success" : "alert-info"}`;
+  toast.classList.remove("hidden");
+  setTimeout(() => toast.classList.add("hidden"), 4000);
+}
+
+async function runWasteFundDemo() {
+  const resultBox = document.getElementById("waste-fund-result");
+  resultBox.classList.remove("hidden");
+  resultBox.className = "alert alert-info";
+  resultBox.textContent = "در حال اجرای نسخه نمایشی صندوق مدیریت زهبل و متان COP31...";
+  try {
+    const res = await apiFetch("/api/me");
+    showToast("نسخه نمایشی فعال شد — صندوق متان و زهبل $۴۸۰M (COP31 آنتالیا) آماده است.", "success");
+    resultBox.innerHTML = `
+      <strong>نسخه نمایشی فعال شد ✓</strong><br>
+      صندوق مدیریت زهبل و متان — COP31 آنتالیا<br>
+      مبلغ: $۴۸۰ میلیون (تعهد خیراهان برای کاهش متان)<br>
+      هدف: کاهش فوری زهبل-derived متان (اولویت اول Turkiye)<br>
+      وضعیت: آماده برای پائل Atikova + Sütline AI<br>
+      کاربر: ${res.user?.name || "نمایشی"} (${res.user?.role || "ADMIN"})
+    `;
+  } catch (err) {
+    resultBox.className = "alert alert-danger";
+    resultBox.textContent = "خطا در اجرای نسخه نمایشی: " + err.message;
+  }
+}
+
+async function runWasteFundDetails() {
+  const resultBox = document.getElementById("waste-fund-result");
+  resultBox.classList.remove("hidden");
+  resultBox.className = "alert alert-info";
+  try {
+    showToast("جزئیات صندوق مدیریت زهبل و متان لود شد.", "success");
+    resultBox.innerHTML = `
+      <strong>جزئیات صندوق مدیریت زهبل و متان — COP31 آنتالیا</strong><br><br>
+      • مبلغ تعهد: $۴۸۰ میلیون دلار (خیراهان، COP31)<br>
+      • متمرکز بر: کاهش زهبل-derived متان (اولویت اول Turkiye)<br>
+      • برنامه: Super Pollutant Country Action Accelerator — $۲۵M، ۷ کشور<br>
+      • پیوند پائل: Atikova (MRV دیجیتال زهبل→بیوگاز) + Sütline AI (هوش مصنوعی زهبل و تجارت)<br>
+      • مکان displayed: COP31 Green Zone + Brazil Pavilion (Pavilion D605, Hall B2)<br>
+      • تاریخ: ۹–۲۰ نوامبر ۲۰۲۶، آنتالیا اکسپو سنتر<br>
+      •상에서: zerowasteфон드، IFCCT، GRA/IRENA (Global Renewables Hub)
+    `;
+  } catch (err) {
+    resultBox.className = "alert alert-danger";
+    resultBox.textContent = "خطا: " + err.message;
+  }
+}
+
 /* ==================== EVENT WIRING ==================== */
 function bindEvents() {
   document.getElementById("btn-demo-login").addEventListener("click", () => loginDemo("ADMIN"));
@@ -1061,6 +1115,9 @@ function bindEvents() {
 
   document.getElementById("btn-verify-vault").addEventListener("click", runLiveVaultVerify);
   document.getElementById("btn-rebuild-zip").addEventListener("click", rebuildBackupZip);
+
+  document.getElementById("btn-waste-fund-demo").addEventListener("click", runWasteFundDemo);
+  document.getElementById("btn-waste-fund-details").addEventListener("click", runWasteFundDetails);
 
   ["crm-search", "crm-filter-stage", "crm-filter-priority"].forEach((id) => {
     document.getElementById(id).addEventListener("input", () => {
